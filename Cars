@@ -108139,6 +108139,296 @@
       "avg_price": "150000",
       "upper_bound_ci_99": "150000",
       "lower_bound_ci_99": "150000"
+    },
+    {
+      "brand": "Changan",
+      "model": "CS55 Plus",
+      "year": "2026",
+      "listings_count": "1",
+      "median_price": "1200000",
+      "avg_price": "1200000",
+      "upper_bound_ci_99": "1200000",
+      "lower_bound_ci_99": "1200000"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Datsun",
+      "year": "2005",
+      "listings_count": "1",
+      "median_price": "120000",
+      "avg_price": "120000",
+      "upper_bound_ci_99": "120000",
+      "lower_bound_ci_99": "120000"
+    },
+    {
+      "brand": "Speranza",
+      "model": "Chery QQ",
+      "year": "2017",
+      "listings_count": "1",
+      "median_price": "470000",
+      "avg_price": "470000",
+      "upper_bound_ci_99": "470000",
+      "lower_bound_ci_99": "470000"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Prado",
+      "year": "2000",
+      "listings_count": "1",
+      "median_price": "550000",
+      "avg_price": "550000",
+      "upper_bound_ci_99": "550000",
+      "lower_bound_ci_99": "550000"
+    },
+    {
+      "brand": "BMW",
+      "model": "315",
+      "year": "2015",
+      "listings_count": "1",
+      "median_price": "650000",
+      "avg_price": "650000",
+      "upper_bound_ci_99": "650000",
+      "lower_bound_ci_99": "650000"
+    },
+    {
+      "brand": "BMW",
+      "model": "328",
+      "year": "2019",
+      "listings_count": "1",
+      "median_price": "1250000",
+      "avg_price": "1250000",
+      "upper_bound_ci_99": "1250000",
+      "lower_bound_ci_99": "1250000"
+    },
+    {
+      "brand": "BMW",
+      "model": "440",
+      "year": "2025",
+      "listings_count": "1",
+      "median_price": "6000000",
+      "avg_price": "6000000",
+      "upper_bound_ci_99": "6000000",
+      "lower_bound_ci_99": "6000000"
+    },
+    {
+      "brand": "BMW",
+      "model": "520i",
+      "year": "1984",
+      "listings_count": "1",
+      "median_price": "120000",
+      "avg_price": "120000",
+      "upper_bound_ci_99": "120000",
+      "lower_bound_ci_99": "120000"
+    },
+    {
+      "brand": "BMW",
+      "model": "M8",
+      "year": "2025",
+      "listings_count": "1",
+      "median_price": "15500000",
+      "avg_price": "15500000",
+      "upper_bound_ci_99": "15500000",
+      "lower_bound_ci_99": "15500000"
+    },
+    {
+      "brand": "BYD",
+      "model": "Denza Z9 GT",
+      "year": "2024",
+      "listings_count": "1",
+      "median_price": "3750000",
+      "avg_price": "3750000",
+      "upper_bound_ci_99": "3750000",
+      "lower_bound_ci_99": "3750000"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Siena",
+      "year": "2022",
+      "listings_count": "1",
+      "median_price": "155000",
+      "avg_price": "155000",
+      "upper_bound_ci_99": "155000",
+      "lower_bound_ci_99": "155000"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "H100",
+      "year": "2013",
+      "listings_count": "1",
+      "median_price": "430000",
+      "avg_price": "430000",
+      "upper_bound_ci_99": "430000",
+      "lower_bound_ci_99": "430000"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "H100",
+      "year": "1998",
+      "listings_count": "1",
+      "median_price": "175000",
+      "avg_price": "175000",
+      "upper_bound_ci_99": "175000",
+      "lower_bound_ci_99": "175000"
+    },
+    {
+      "brand": "Jaguar",
+      "model": "X-Type",
+      "year": "2000",
+      "listings_count": "1",
+      "median_price": "370000",
+      "avg_price": "370000",
+      "upper_bound_ci_99": "370000",
+      "lower_bound_ci_99": "370000"
+    },
+    {
+      "brand": "KGM",
+      "model": "Actyon",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "2800000",
+      "avg_price": "2800000",
+      "upper_bound_ci_99": "2800000",
+      "lower_bound_ci_99": "2800000"
+    },
+    {
+      "brand": "Kia",
+      "model": "Optima",
+      "year": "2016",
+      "listings_count": "1",
+      "median_price": "900000",
+      "avg_price": "900000",
+      "upper_bound_ci_99": "900000",
+      "lower_bound_ci_99": "900000"
+    },
+    {
+      "brand": "KYC",
+      "model": "X5",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "775000",
+      "avg_price": "775000",
+      "upper_bound_ci_99": "775000",
+      "lower_bound_ci_99": "775000"
+    },
+    {
+      "brand": "Lada",
+      "model": "Granta",
+      "year": "2004",
+      "listings_count": "1",
+      "median_price": "60000",
+      "avg_price": "60000",
+      "upper_bound_ci_99": "60000",
+      "lower_bound_ci_99": "60000"
+    },
+    {
+      "brand": "Lynk & Co",
+      "model": "6",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "1365000",
+      "avg_price": "1365000",
+      "upper_bound_ci_99": "1365000",
+      "lower_bound_ci_99": "1365000"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "A 35 AMG",
+      "year": "2013",
+      "listings_count": "1",
+      "median_price": "660000",
+      "avg_price": "660000",
+      "upper_bound_ci_99": "660000",
+      "lower_bound_ci_99": "660000"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "C180",
+      "year": "1978",
+      "listings_count": "1",
+      "median_price": "160000",
+      "avg_price": "160000",
+      "upper_bound_ci_99": "160000",
+      "lower_bound_ci_99": "160000"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "E220",
+      "year": "1976",
+      "listings_count": "1",
+      "median_price": "95000",
+      "avg_price": "95000",
+      "upper_bound_ci_99": "95000",
+      "lower_bound_ci_99": "95000"
+    },
+    {
+      "brand": "Mitsubishi",
+      "model": "Colt",
+      "year": "1985",
+      "listings_count": "1",
+      "median_price": "120000",
+      "avg_price": "120000",
+      "upper_bound_ci_99": "120000",
+      "lower_bound_ci_99": "120000"
+    },
+    {
+      "brand": "Mitsubishi",
+      "model": "Eclipse",
+      "year": "1998",
+      "listings_count": "1",
+      "median_price": "245000",
+      "avg_price": "245000",
+      "upper_bound_ci_99": "245000",
+      "lower_bound_ci_99": "245000"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Altima",
+      "year": "1990",
+      "listings_count": "1",
+      "median_price": "150000",
+      "avg_price": "150000",
+      "upper_bound_ci_99": "150000",
+      "lower_bound_ci_99": "150000"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Armada",
+      "year": "2005",
+      "listings_count": "1",
+      "median_price": "800000",
+      "avg_price": "800000",
+      "upper_bound_ci_99": "800000",
+      "lower_bound_ci_99": "800000"
+    },
+    {
+      "brand": "Suzuki",
+      "model": "Celerio",
+      "year": "2019",
+      "listings_count": "1",
+      "median_price": "495000",
+      "avg_price": "495000",
+      "upper_bound_ci_99": "495000",
+      "lower_bound_ci_99": "495000"
+    },
+    {
+      "brand": "Suzuki",
+      "model": "Samurai",
+      "year": "1986",
+      "listings_count": "1",
+      "median_price": "300000",
+      "avg_price": "300000",
+      "upper_bound_ci_99": "300000",
+      "lower_bound_ci_99": "300000"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Hiace",
+      "year": "2003",
+      "listings_count": "1",
+      "median_price": "1050000",
+      "avg_price": "1050000",
+      "upper_bound_ci_99": "1050000",
+      "lower_bound_ci_99": "1050000"
     }
   ]
 }
