@@ -108429,6 +108429,186 @@
       "avg_price": "1050000",
       "upper_bound_ci_99": "1050000",
       "lower_bound_ci_99": "1050000"
+    },
+    {
+      "brand": "Audi",
+      "model": "A6",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "4200000",
+      "avg_price": "4200000",
+      "upper_bound_ci_99": "4200000",
+      "lower_bound_ci_99": "4200000"
+    },
+    {
+      "brand": "Baic",
+      "model": "X7",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "1325000",
+      "avg_price": "1325000",
+      "upper_bound_ci_99": "1325000",
+      "lower_bound_ci_99": "1325000"
+    },
+    {
+      "brand": "BMW",
+      "model": "735",
+      "year": "2004",
+      "listings_count": "1",
+      "median_price": "650000",
+      "avg_price": "650000",
+      "upper_bound_ci_99": "650000",
+      "lower_bound_ci_99": "650000"
+    },
+    {
+      "brand": "Chery",
+      "model": "A5",
+      "year": "2015",
+      "listings_count": "1",
+      "median_price": "250000",
+      "avg_price": "250000",
+      "upper_bound_ci_99": "250000",
+      "lower_bound_ci_99": "250000"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Groove",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "840000",
+      "avg_price": "840000",
+      "upper_bound_ci_99": "840000",
+      "lower_bound_ci_99": "840000"
+    },
+    {
+      "brand": "Chrysler",
+      "model": "PT Cruiser",
+      "year": "2001",
+      "listings_count": "1",
+      "median_price": "210000",
+      "avg_price": "210000",
+      "upper_bound_ci_99": "210000",
+      "lower_bound_ci_99": "210000"
+    },
+    {
+      "brand": "Citroen",
+      "model": "C Elysee",
+      "year": "2017",
+      "listings_count": "1",
+      "median_price": "480000",
+      "avg_price": "480000",
+      "upper_bound_ci_99": "480000",
+      "lower_bound_ci_99": "480000"
+    },
+    {
+      "brand": "Fiat",
+      "model": "500X",
+      "year": "2018",
+      "listings_count": "1",
+      "median_price": "695000",
+      "avg_price": "695000",
+      "upper_bound_ci_99": "695000",
+      "lower_bound_ci_99": "695000"
+    },
+    {
+      "brand": "Jac",
+      "model": "J6",
+      "year": "2025",
+      "listings_count": "1",
+      "median_price": "1350000",
+      "avg_price": "1350000",
+      "upper_bound_ci_99": "1350000",
+      "lower_bound_ci_99": "1350000"
+    },
+    {
+      "brand": "Kia",
+      "model": "Rio",
+      "year": "2023",
+      "listings_count": "1",
+      "median_price": "800000",
+      "avg_price": "800000",
+      "upper_bound_ci_99": "800000",
+      "lower_bound_ci_99": "800000"
+    },
+    {
+      "brand": "Lada",
+      "model": "2017",
+      "year": "2012",
+      "listings_count": "1",
+      "median_price": "170000",
+      "avg_price": "170000",
+      "upper_bound_ci_99": "170000",
+      "lower_bound_ci_99": "170000"
+    },
+    {
+      "brand": "Lada",
+      "model": "Niva",
+      "year": "2002",
+      "listings_count": "1",
+      "median_price": "230000",
+      "avg_price": "230000",
+      "upper_bound_ci_99": "230000",
+      "lower_bound_ci_99": "230000"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "E350",
+      "year": "2015",
+      "listings_count": "1",
+      "median_price": "2800000",
+      "avg_price": "2800000",
+      "upper_bound_ci_99": "2800000",
+      "lower_bound_ci_99": "2800000"
+    },
+    {
+      "brand": "MINI",
+      "model": "Countryman",
+      "year": "2012",
+      "listings_count": "1",
+      "median_price": "710000",
+      "avg_price": "710000",
+      "upper_bound_ci_99": "710000",
+      "lower_bound_ci_99": "710000"
+    },
+    {
+      "brand": "Mitsubishi",
+      "model": "L300",
+      "year": "1984",
+      "listings_count": "1",
+      "median_price": "250000",
+      "avg_price": "250000",
+      "upper_bound_ci_99": "250000",
+      "lower_bound_ci_99": "250000"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Xterra",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "2300000",
+      "avg_price": "2300000",
+      "upper_bound_ci_99": "2300000",
+      "lower_bound_ci_99": "2300000"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "301",
+      "year": "2001",
+      "listings_count": "1",
+      "median_price": "200000",
+      "avg_price": "200000",
+      "upper_bound_ci_99": "200000",
+      "lower_bound_ci_99": "200000"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "405",
+      "year": "1982",
+      "listings_count": "1",
+      "median_price": "115000",
+      "avg_price": "115000",
+      "upper_bound_ci_99": "115000",
+      "lower_bound_ci_99": "115000"
     }
   ]
 }
