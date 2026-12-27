@@ -53368,7 +53368,7 @@
       "median_price": "0",
       "avg_price": "0",
       "upper_bound_ci_99": "0",
-      "lower_bound_ci_99": "280000"
+      "lower_bound_ci_99": "250000"
     },
     {
       "brand": "Renault",
@@ -108609,6 +108609,186 @@
       "avg_price": "115000",
       "upper_bound_ci_99": "115000",
       "lower_bound_ci_99": "115000"
+    },
+    {
+      "brand": "Audi",
+      "model": "A3",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "2050000",
+      "avg_price": "2050000",
+      "upper_bound_ci_99": "2050000",
+      "lower_bound_ci_99": "2050000"
+    },
+    {
+      "brand": "BMW",
+      "model": "X6 M",
+      "year": "2011",
+      "listings_count": "1",
+      "median_price": "2000000",
+      "avg_price": "2000000",
+      "upper_bound_ci_99": "2000000",
+      "lower_bound_ci_99": "2000000"
+    },
+    {
+      "brand": "Changan",
+      "model": "CS35",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "1230000",
+      "avg_price": "1230000",
+      "upper_bound_ci_99": "1230000",
+      "lower_bound_ci_99": "1230000"
+    },
+    {
+      "brand": "Citroen",
+      "model": "C3",
+      "year": "2015",
+      "listings_count": "1",
+      "median_price": "430000",
+      "avg_price": "430000",
+      "upper_bound_ci_99": "430000",
+      "lower_bound_ci_99": "430000"
+    },
+    {
+      "brand": "Honda",
+      "model": "HR-V",
+      "year": "2003",
+      "listings_count": "1",
+      "median_price": "450000",
+      "avg_price": "450000",
+      "upper_bound_ci_99": "450000",
+      "lower_bound_ci_99": "450000"
+    },
+    {
+      "brand": "ICAUR",
+      "model": "V27",
+      "year": "2026",
+      "listings_count": "1",
+      "median_price": "1950000",
+      "avg_price": "1950000",
+      "upper_bound_ci_99": "1950000",
+      "lower_bound_ci_99": "1950000"
+    },
+    {
+      "brand": "Li Auto",
+      "model": "L6",
+      "year": "2017",
+      "listings_count": "1",
+      "median_price": "950000",
+      "avg_price": "950000",
+      "upper_bound_ci_99": "950000",
+      "lower_bound_ci_99": "950000"
+    },
+    {
+      "brand": "Mazda",
+      "model": "929",
+      "year": "1987",
+      "listings_count": "1",
+      "median_price": "195000",
+      "avg_price": "195000",
+      "upper_bound_ci_99": "195000",
+      "lower_bound_ci_99": "195000"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "CLK",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "3575000",
+      "avg_price": "3575000",
+      "upper_bound_ci_99": "3575000",
+      "lower_bound_ci_99": "3575000"
+    },
+    {
+      "brand": "Volvo",
+      "model": "244",
+      "year": "1986",
+      "listings_count": "1",
+      "median_price": "105000",
+      "avg_price": "105000",
+      "upper_bound_ci_99": "105000",
+      "lower_bound_ci_99": "105000"
+    },
+    {
+      "brand": "BMW",
+      "model": "X3 M",
+      "year": "2025",
+      "listings_count": "1",
+      "median_price": "7100000",
+      "avg_price": "7100000",
+      "upper_bound_ci_99": "7100000",
+      "lower_bound_ci_99": "7100000"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Spark EV",
+      "year": "2024",
+      "listings_count": "1",
+      "median_price": "650000",
+      "avg_price": "650000",
+      "upper_bound_ci_99": "650000",
+      "lower_bound_ci_99": "650000"
+    },
+    {
+      "brand": "Ford",
+      "model": "F-150",
+      "year": "2012",
+      "listings_count": "1",
+      "median_price": "450000",
+      "avg_price": "450000",
+      "upper_bound_ci_99": "450000",
+      "lower_bound_ci_99": "450000"
+    },
+    {
+      "brand": "Jaguar",
+      "model": "I‑Pace",
+      "year": "2024",
+      "listings_count": "1",
+      "median_price": "3050000",
+      "avg_price": "3050000",
+      "upper_bound_ci_99": "3050000",
+      "lower_bound_ci_99": "3050000"
+    },
+    {
+      "brand": "Kia",
+      "model": "Grand Cerato",
+      "year": "2015",
+      "listings_count": "1",
+      "median_price": "725000",
+      "avg_price": "725000",
+      "upper_bound_ci_99": "725000",
+      "lower_bound_ci_99": "725000"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLB 200",
+      "year": "2022",
+      "listings_count": "1",
+      "median_price": "2150000",
+      "avg_price": "2150000",
+      "upper_bound_ci_99": "2150000",
+      "lower_bound_ci_99": "2150000"
+    },
+    {
+      "brand": "Renault",
+      "model": "Sandero Stepway",
+      "year": "2010",
+      "listings_count": "1",
+      "median_price": "290000",
+      "avg_price": "290000",
+      "upper_bound_ci_99": "290000",
+      "lower_bound_ci_99": "290000"
+    },
+    {
+      "brand": "Suzuki",
+      "model": "Carry",
+      "year": "2008",
+      "listings_count": "1",
+      "median_price": "130000",
+      "avg_price": "130000",
+      "upper_bound_ci_99": "130000",
+      "lower_bound_ci_99": "130000"
     }
   ]
 }
