@@ -108789,6 +108789,306 @@
       "avg_price": "130000",
       "upper_bound_ci_99": "130000",
       "lower_bound_ci_99": "130000"
+    },
+    {
+      "brand": "Chana",
+      "model": "Star 2",
+      "year": "2013",
+      "listings_count": "1",
+      "median_price": "240000",
+      "avg_price": "240000",
+      "upper_bound_ci_99": "240000",
+      "lower_bound_ci_99": "240000"
+    },
+    {
+      "brand": "Chery",
+      "model": "E5",
+      "year": "2007",
+      "listings_count": "1",
+      "median_price": "170000",
+      "avg_price": "170000",
+      "upper_bound_ci_99": "170000",
+      "lower_bound_ci_99": "170000"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Trailblazer",
+      "year": "2006",
+      "listings_count": "1",
+      "median_price": "600000",
+      "avg_price": "600000",
+      "upper_bound_ci_99": "600000",
+      "lower_bound_ci_99": "600000"
+    },
+    {
+      "brand": "Geely",
+      "model": "Emgrand X7",
+      "year": "2026",
+      "listings_count": "1",
+      "median_price": "855000",
+      "avg_price": "855000",
+      "upper_bound_ci_99": "855000",
+      "lower_bound_ci_99": "855000"
+    },
+    {
+      "brand": "GMC",
+      "model": "Hummer EV",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "7100000",
+      "avg_price": "7100000",
+      "upper_bound_ci_99": "7100000",
+      "lower_bound_ci_99": "7100000"
+    },
+    {
+      "brand": "Hongqi",
+      "model": "H5",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "1430000",
+      "avg_price": "1430000",
+      "upper_bound_ci_99": "1430000",
+      "lower_bound_ci_99": "1430000"
+    },
+    {
+      "brand": "Hongqi",
+      "model": "H5",
+      "year": "2026",
+      "listings_count": "1",
+      "median_price": "1430000",
+      "avg_price": "1430000",
+      "upper_bound_ci_99": "1430000",
+      "lower_bound_ci_99": "1430000"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "XD",
+      "year": "2000",
+      "listings_count": "1",
+      "median_price": "410000",
+      "avg_price": "410000",
+      "upper_bound_ci_99": "410000",
+      "lower_bound_ci_99": "410000"
+    },
+    {
+      "brand": "Jac",
+      "model": "JS3",
+      "year": "2020",
+      "listings_count": "1",
+      "median_price": "750000",
+      "avg_price": "750000",
+      "upper_bound_ci_99": "750000",
+      "lower_bound_ci_99": "750000"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Discovery",
+      "year": "2023",
+      "listings_count": "1",
+      "median_price": "2950000",
+      "avg_price": "2950000",
+      "upper_bound_ci_99": "2950000",
+      "lower_bound_ci_99": "2950000"
+    },
+    {
+      "brand": "Maserati",
+      "model": "Grecale GT",
+      "year": "2023",
+      "listings_count": "1",
+      "median_price": "2950000",
+      "avg_price": "2950000",
+      "upper_bound_ci_99": "2950000",
+      "lower_bound_ci_99": "2950000"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "E300",
+      "year": "2003",
+      "listings_count": "1",
+      "median_price": "850000",
+      "avg_price": "850000",
+      "upper_bound_ci_99": "850000",
+      "lower_bound_ci_99": "850000"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "E350",
+      "year": "2021",
+      "listings_count": "1",
+      "median_price": "1695000",
+      "avg_price": "1695000",
+      "upper_bound_ci_99": "1695000",
+      "lower_bound_ci_99": "1695000"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "S280",
+      "year": "1978",
+      "listings_count": "1",
+      "median_price": "370000",
+      "avg_price": "370000",
+      "upper_bound_ci_99": "370000",
+      "lower_bound_ci_99": "370000"
+    },
+    {
+      "brand": "Mitsubishi",
+      "model": "L 200",
+      "year": "2002",
+      "listings_count": "1",
+      "median_price": "350000",
+      "avg_price": "350000",
+      "upper_bound_ci_99": "350000",
+      "lower_bound_ci_99": "350000"
+    },
+    {
+      "brand": "Nissan",
+      "model": "370Z",
+      "year": "1987",
+      "listings_count": "1",
+      "median_price": "250000",
+      "avg_price": "250000",
+      "upper_bound_ci_99": "250000",
+      "lower_bound_ci_99": "250000"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Pickup",
+      "year": "1999",
+      "listings_count": "1",
+      "median_price": "210000",
+      "avg_price": "210000",
+      "upper_bound_ci_99": "210000",
+      "lower_bound_ci_99": "210000"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Pickup",
+      "year": "1984",
+      "listings_count": "1",
+      "median_price": "220000",
+      "avg_price": "220000",
+      "upper_bound_ci_99": "220000",
+      "lower_bound_ci_99": "220000"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "CC",
+      "year": "2009",
+      "listings_count": "1",
+      "median_price": "600000",
+      "avg_price": "600000",
+      "upper_bound_ci_99": "600000",
+      "lower_bound_ci_99": "600000"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "T-Roc",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "2050000",
+      "avg_price": "2050000",
+      "upper_bound_ci_99": "2050000",
+      "lower_bound_ci_99": "2050000"
+    },
+    {
+      "brand": "BMW",
+      "model": "523",
+      "year": "2019",
+      "listings_count": "1",
+      "median_price": "1500000",
+      "avg_price": "1500000",
+      "upper_bound_ci_99": "1500000",
+      "lower_bound_ci_99": "1500000"
+    },
+    {
+      "brand": "BMW",
+      "model": "760i",
+      "year": "2024",
+      "listings_count": "1",
+      "median_price": "8500000",
+      "avg_price": "8500000",
+      "upper_bound_ci_99": "8500000",
+      "lower_bound_ci_99": "8500000"
+    },
+    {
+      "brand": "Brilliance",
+      "model": "H530",
+      "year": "2023",
+      "listings_count": "1",
+      "median_price": "600000",
+      "avg_price": "600000",
+      "upper_bound_ci_99": "600000",
+      "lower_bound_ci_99": "600000"
+    },
+    {
+      "brand": "Cadillac",
+      "model": "Escalade",
+      "year": "2014",
+      "listings_count": "1",
+      "median_price": "2775000",
+      "avg_price": "2775000",
+      "upper_bound_ci_99": "2775000",
+      "lower_bound_ci_99": "2775000"
+    },
+    {
+      "brand": "Daihatsu",
+      "model": "Pickup",
+      "year": "1984",
+      "listings_count": "1",
+      "median_price": "400000",
+      "avg_price": "400000",
+      "upper_bound_ci_99": "400000",
+      "lower_bound_ci_99": "400000"
+    },
+    {
+      "brand": "Lada",
+      "model": "2017",
+      "year": "2013",
+      "listings_count": "1",
+      "median_price": "195000",
+      "avg_price": "195000",
+      "upper_bound_ci_99": "195000",
+      "lower_bound_ci_99": "195000"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "C180",
+      "year": "1974",
+      "listings_count": "1",
+      "median_price": "280000",
+      "avg_price": "280000",
+      "upper_bound_ci_99": "280000",
+      "lower_bound_ci_99": "280000"
+    },
+    {
+      "brand": "MINI",
+      "model": "John Cooper Works",
+      "year": "2013",
+      "listings_count": "1",
+      "median_price": "1000000",
+      "avg_price": "1000000",
+      "upper_bound_ci_99": "1000000",
+      "lower_bound_ci_99": "1000000"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "Partner",
+      "year": "2013",
+      "listings_count": "1",
+      "median_price": "400000",
+      "avg_price": "400000",
+      "upper_bound_ci_99": "400000",
+      "lower_bound_ci_99": "400000"
+    },
+    {
+      "brand": "Rolls Royce",
+      "model": "Dawn",
+      "year": "2021",
+      "listings_count": "1",
+      "median_price": "25500000",
+      "avg_price": "25500000",
+      "upper_bound_ci_99": "25500000",
+      "lower_bound_ci_99": "25500000"
     }
   ]
 }
