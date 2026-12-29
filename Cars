@@ -109089,6 +109089,96 @@
       "avg_price": "25500000",
       "upper_bound_ci_99": "25500000",
       "lower_bound_ci_99": "25500000"
+    },
+    {
+      "brand": "Opel",
+      "model": "Insignia",
+      "year": "2026",
+      "listings_count": "1",
+      "median_price": "1450000",
+      "avg_price": "1450000",
+      "upper_bound_ci_99": "1450000",
+      "lower_bound_ci_99": "1450000"
+    },
+    {
+      "brand": "BMW",
+      "model": "218 i",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "2350000",
+      "avg_price": "2350000",
+      "upper_bound_ci_99": "2350000",
+      "lower_bound_ci_99": "2350000"
+    },
+    {
+      "brand": "BMW",
+      "model": "316",
+      "year": "1980",
+      "listings_count": "1",
+      "median_price": "150000",
+      "avg_price": "150000",
+      "upper_bound_ci_99": "150000",
+      "lower_bound_ci_99": "150000"
+    },
+    {
+      "brand": "Dodge",
+      "model": "Durango",
+      "year": "1999",
+      "listings_count": "1",
+      "median_price": "250000",
+      "avg_price": "250000",
+      "upper_bound_ci_99": "250000",
+      "lower_bound_ci_99": "250000"
+    },
+    {
+      "brand": "Geely",
+      "model": "Ck",
+      "year": "2012",
+      "listings_count": "1",
+      "median_price": "160000",
+      "avg_price": "160000",
+      "upper_bound_ci_99": "160000",
+      "lower_bound_ci_99": "160000"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Viva",
+      "year": "2011",
+      "listings_count": "1",
+      "median_price": "330000",
+      "avg_price": "330000",
+      "upper_bound_ci_99": "330000",
+      "lower_bound_ci_99": "330000"
+    },
+    {
+      "brand": "Opel",
+      "model": "Crossland",
+      "year": "2027",
+      "listings_count": "1",
+      "median_price": "1925000",
+      "avg_price": "1925000",
+      "upper_bound_ci_99": "1925000",
+      "lower_bound_ci_99": "1925000"
+    },
+    {
+      "brand": "Renault",
+      "model": "Duster",
+      "year": "2006",
+      "listings_count": "1",
+      "median_price": "570000",
+      "avg_price": "570000",
+      "upper_bound_ci_99": "570000",
+      "lower_bound_ci_99": "570000"
+    },
+    {
+      "brand": "Suzuki",
+      "model": "Carry",
+      "year": "2023",
+      "listings_count": "1",
+      "median_price": "485000",
+      "avg_price": "485000",
+      "upper_bound_ci_99": "485000",
+      "lower_bound_ci_99": "485000"
     }
   ]
 }
