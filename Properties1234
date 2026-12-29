@@ -30099,7 +30099,7 @@
       "geol4": "Kilo 21",
       "unit_type": "Retail",
       "lower_limit": "300000",
-      "Price_Per_Meter": "5280"
+      "Price_Per_Meter": "25280"
     },
     {
       "cat": "Villas For Sale",
@@ -41223,15 +41223,6 @@
       "unit_type": "Stand Alone Villa",
       "lower_limit": "6000000",
       "Price_Per_Meter": "55000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "Prk Vie",
-      "unit_type": "Apartment",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "44000"
     },
     {
       "cat": "Apartments for Sale",
@@ -99220,15 +99211,6 @@
       "Price_Per_Meter": "27720"
     },
     {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "Prk Vie",
-      "unit_type": "Office",
-      "lower_limit": "5500000",
-      "Price_Per_Meter": "154000"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Cairo",
       "geol3": "Nasr City",
@@ -101692,15 +101674,6 @@
       "unit_type": "Town House",
       "lower_limit": "16500000",
       "Price_Per_Meter": "65120"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "Prk Vie",
-      "unit_type": "Retail",
-      "lower_limit": "13000000",
-      "Price_Per_Meter": "229680"
     },
     {
       "cat": "Apartments for Sale",
@@ -141430,25 +141403,6 @@
       "Price_Per_Meter": "126000"
     },
     {
-      "cat": "Retail",
-      "geol2": "Cairo",
-      "geol3": "Sheraton",
-      "geol4": "Cairo International Airport Rd",
-      "unit_type": "Retail",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "115000"
-    },
-    {
-      "cat": "Garage",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "3rd Settlement",
-      "geol5": "Mega Mall",
-      "unit_type": "Garage",
-      "lower_limit": "1500000",
-      "Price_Per_Meter": "4000"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Alexandria",
       "geol3": "Gianaclis",
@@ -145498,16 +145452,6 @@
       "Price_Per_Meter": "25000"
     },
     {
-      "cat": "Retail",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Prk Vie",
-      "unit_type": "Retail",
-      "lower_limit": "30000000",
-      "Price_Per_Meter": "110000"
-    },
-    {
       "cat": "Commercial for Sale",
       "geol2": "Giza",
       "geol3": "Hadayek al-Ahram",
@@ -145775,7 +145719,7 @@
       "geol5": "Prk Vie",
       "unit_type": "Retail",
       "lower_limit": "57600000",
-      "Price_Per_Meter": "1152000"
+      "Price_Per_Meter": "115200"
     },
     {
       "cat": "Commercial for Sale",
@@ -155404,17 +155348,6 @@
       "unit_type": "Town House",
       "lower_limit": "12500000",
       "Price_Per_Meter": "52000"
-    },
-    {
-      "cat": "Clinic",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Al Narges",
-      "geol6": "Ozone Medical Center",
-      "unit_type": "Clinic",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "100000"
     },
     {
       "cat": "Apartments for Sale",
@@ -187046,16 +186979,6 @@
       "Price_Per_Meter": "110000"
     },
     {
-      "cat": "Roof",
-      "geol2": "Cairo",
-      "geol3": "Shorouk City",
-      "geol4": "7th District",
-      "geol5": "1st Neighborhood",
-      "unit_type": "Roof",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "19500"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Alexandria",
       "geol3": "Sidi Beshr",
@@ -187345,15 +187268,6 @@
       "unit_type": "Commercial Building",
       "lower_limit": "150000000",
       "Price_Per_Meter": "34405"
-    },
-    {
-      "cat": "Roof",
-      "geol2": "Red Sea",
-      "geol3": "Hurghada",
-      "geol4": "Al Kawther",
-      "unit_type": "Roof",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "18200"
     },
     {
       "cat": "Apartments for Sale",
@@ -187724,17 +187638,6 @@
       "unit_type": "Commercial Building",
       "lower_limit": "500000000",
       "Price_Per_Meter": "50000"
-    },
-    {
-      "cat": "Retail",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "North 90 Street",
-      "geol6": "Granoy Mall",
-      "unit_type": "Retail",
-      "lower_limit": "35000000",
-      "Price_Per_Meter": "207229"
     },
     {
       "cat": "Commercial for Sale",
@@ -190581,17 +190484,6 @@
       "Price_Per_Meter": "4500"
     },
     {
-      "cat": "Retail",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "1st Settlement",
-      "geol5": "El Koronfel",
-      "geol6": "Dar Misr",
-      "unit_type": "Retail",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "250500"
-    },
-    {
       "cat": "Villas For Sale",
       "geol2": "Giza",
       "geol3": "6th of October",
@@ -192465,24 +192357,6 @@
       "unit_type": "Stand Alone Villa",
       "lower_limit": "7000000",
       "Price_Per_Meter": "30000"
-    },
-    {
-      "cat": "Showroom",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "New October",
-      "unit_type": "Showroom",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "106250"
-    },
-    {
-      "cat": "Warehouse",
-      "geol2": "Cairo",
-      "geol3": "Obour City",
-      "geol4": "Industrial Zone 1",
-      "unit_type": "Warehouse",
-      "lower_limit": "50000000",
-      "Price_Per_Meter": "18571"
     },
     {
       "cat": "Apartments for Sale",
@@ -196971,24 +196845,6 @@
       "Price_Per_Meter": "45000"
     },
     {
-      "cat": "Factory",
-      "geol2": "Cairo",
-      "geol3": "Shorouk City",
-      "geol4": "Gamal Abdel Nasser Axis El Shorouk",
-      "unit_type": "Factory",
-      "lower_limit": "45000000",
-      "Price_Per_Meter": "133531"
-    },
-    {
-      "cat": "Restaurant & Cafe",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Giza Crown Tower",
-      "unit_type": "Restaurant & Cafe",
-      "lower_limit": "4620000",
-      "Price_Per_Meter": "171111"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Giza",
       "geol3": "Agouza",
@@ -196996,24 +196852,6 @@
       "unit_type": "Apartment",
       "lower_limit": "18500000",
       "Price_Per_Meter": "46250"
-    },
-    {
-      "cat": "Restaurant & Cafe",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Dar Misr",
-      "unit_type": "Restaurant & Cafe",
-      "lower_limit": "3900000",
-      "Price_Per_Meter": "120000"
-    },
-    {
-      "cat": "Restaurant & Cafe",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Degla Gardens",
-      "unit_type": "Restaurant & Cafe",
-      "lower_limit": "3600000",
-      "Price_Per_Meter": "120000"
     },
     {
       "cat": "Commercial for Sale",
@@ -200906,16 +200744,6 @@
       "Price_Per_Meter": "135000"
     },
     {
-      "cat": "Restaurant & Cafe",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "R3",
-      "geol5": "Al Maqsad",
-      "unit_type": "Restaurant & Cafe",
-      "lower_limit": "7700000",
-      "Price_Per_Meter": "97468"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Cairo",
       "geol3": "New Cairo",
@@ -202441,15 +202269,6 @@
       "unit_type": "Standalone Villa",
       "lower_limit": "6000000",
       "Price_Per_Meter": "20000"
-    },
-    {
-      "cat": "Roof",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Tesla Residence",
-      "unit_type": "Roof",
-      "lower_limit": "35000000",
-      "Price_Per_Meter": "22500"
     },
     {
       "cat": "Apartments for Sale",
