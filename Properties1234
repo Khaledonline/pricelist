@@ -14054,7 +14054,7 @@
       "geol4": "Al Hadaba Al Olya",
       "unit_type": "Garage",
       "lower_limit": "6000000",
-      "Price_Per_Meter": "352000"
+      "Price_Per_Meter": "7000"
     },
     {
       "cat": "Apartments for Sale",
@@ -16803,7 +16803,7 @@
       "geol4": "Badya Palm Hills",
       "unit_type": "Apartment",
       "lower_limit": "4000000",
-      "Price_Per_Meter": "50720"
+      "Price_Per_Meter": "25720"
     },
     {
       "cat": "Villas For Sale",
@@ -176692,7 +176692,7 @@
       "geol4": "9th District",
       "unit_type": "Duplex",
       "lower_limit": "4650000",
-      "Price_Per_Meter": "77500"
+      "Price_Per_Meter": "15500"
     },
     {
       "cat": "Villas For Sale",
@@ -203558,6 +203558,336 @@
       "unit_type": "Town House",
       "lower_limit": "16747350",
       "Price_Per_Meter": "111649"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Alexandria",
+      "geol3": "Agami",
+      "geol4": "Al Hanouvel",
+      "geol5": "Abou Hindia St.",
+      "unit_type": "Apartment",
+      "lower_limit": "612000",
+      "Price_Per_Meter": "6120"
+    },
+    {
+      "cat": "Villas For Sale",
+      "geol2": "Alexandria",
+      "geol3": "Borg al-Arab",
+      "geol4": "New Borg Al Arab City / Marsa Matrouh Road",
+      "unit_type": "Twin House",
+      "lower_limit": "3256400",
+      "Price_Per_Meter": "18608"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Alexandria",
+      "geol3": "Miami",
+      "geol4": "Street 18",
+      "unit_type": "Apartment",
+      "lower_limit": "2304000",
+      "Price_Per_Meter": "23040"
+    },
+    {
+      "cat": "Commercial for Sale",
+      "geol2": "Cairo",
+      "geol3": "Badr City",
+      "geol4": "District 6",
+      "unit_type": "Restaurant & Cafe",
+      "lower_limit": "4736750",
+      "Price_Per_Meter": "18947"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Cairo",
+      "geol3": "Maadi",
+      "geol4": "Nile Pearl Tower",
+      "unit_type": "Apartment",
+      "lower_limit": "4000000",
+      "Price_Per_Meter": "40000"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Cairo",
+      "geol3": "Matareya",
+      "geol4": "Shagaret Mariam",
+      "geol5": "Abtal Portsaid St.",
+      "unit_type": "Apartment",
+      "lower_limit": "1250000",
+      "Price_Per_Meter": "12500"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Cairo",
+      "geol3": "Mokattam",
+      "geol4": "Al Hadaba Al Olya",
+      "geol5": "Adly El Meligy St.",
+      "unit_type": "Apartment",
+      "lower_limit": "2012100",
+      "Price_Per_Meter": "20121"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Cairo",
+      "geol3": "New Cairo",
+      "geol4": "Rehab City",
+      "geol5": "Eighth Phase",
+      "unit_type": "Apartment",
+      "lower_limit": "5290000",
+      "Price_Per_Meter": "52900"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Cairo",
+      "geol3": "New Cairo",
+      "geol4": "Rehab City",
+      "geol5": "First Phase",
+      "unit_type": "Apartment",
+      "lower_limit": "5062500",
+      "Price_Per_Meter": "50625"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Cairo",
+      "geol3": "New Cairo",
+      "geol4": "Rehab City",
+      "geol5": "Ninth Phase",
+      "unit_type": "Apartment",
+      "lower_limit": "5062500",
+      "Price_Per_Meter": "50625"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Cairo",
+      "geol3": "New Cairo",
+      "geol4": "5th Settlement",
+      "geol5": "West Golf",
+      "unit_type": "Duplex",
+      "lower_limit": "5665600",
+      "Price_Per_Meter": "35410"
+    },
+    {
+      "cat": "Villas For Sale",
+      "geol2": "Cairo",
+      "geol3": "New Cairo",
+      "geol4": "5th Settlement",
+      "geol5": "X Mall",
+      "unit_type": "Stand Alone Villa",
+      "lower_limit": "20850000",
+      "Price_Per_Meter": "69500"
+    },
+    {
+      "cat": "Commercial for Sale",
+      "geol2": "Cairo",
+      "geol3": "New Capital City",
+      "geol4": "Tiba Smart City",
+      "unit_type": "Clinic",
+      "lower_limit": "5267300",
+      "Price_Per_Meter": "105346"
+    },
+    {
+      "cat": "Commercial for Sale",
+      "geol2": "Cairo",
+      "geol3": "Obour City",
+      "geol4": "NXT Mall",
+      "unit_type": "Pharmacy",
+      "lower_limit": "7548360",
+      "Price_Per_Meter": "188709"
+    },
+    {
+      "cat": "Villas For Sale",
+      "geol2": "Cairo",
+      "geol3": "Shorouk City",
+      "geol4": "5th Zone",
+      "unit_type": "Stand Alone Villa",
+      "lower_limit": "18562500",
+      "Price_Per_Meter": "61875"
+    },
+    {
+      "cat": "Commercial for Sale",
+      "geol2": "Giza",
+      "geol3": "6th of October",
+      "geol4": "New October",
+      "geol5": "Kaf Plaza Mall",
+      "unit_type": "Retail",
+      "lower_limit": "5175000",
+      "Price_Per_Meter": "103500"
+    },
+    {
+      "cat": "Commercial for Sale",
+      "geol2": "Giza",
+      "geol3": "6th of October",
+      "geol4": "New October",
+      "geol5": "Kaf Plaza Mall",
+      "unit_type": "Office",
+      "lower_limit": "2475000",
+      "Price_Per_Meter": "49500"
+    },
+    {
+      "cat": "Commercial for Sale",
+      "geol2": "Giza",
+      "geol3": "6th of October",
+      "geol4": "New October",
+      "geol5": "Kaf Plaza Mall",
+      "unit_type": "Clinic",
+      "lower_limit": "2475000",
+      "Price_Per_Meter": "49500"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Giza",
+      "geol3": "6th of October",
+      "geol4": "1st District",
+      "unit_type": "Penthouse",
+      "lower_limit": "2915000",
+      "Price_Per_Meter": "14575"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Giza",
+      "geol3": "6th of October",
+      "geol4": "Investors",
+      "unit_type": "Apartment",
+      "lower_limit": "1542800",
+      "Price_Per_Meter": "15428"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Giza",
+      "geol3": "6th of October",
+      "geol4": "Bait Al Watan Al Takmely",
+      "unit_type": "Roof",
+      "lower_limit": "1215750",
+      "Price_Per_Meter": "8105"
+    },
+    {
+      "cat": "Commercial for Sale",
+      "geol2": "Giza",
+      "geol3": "6th of October",
+      "geol4": "Palm Gate Mall",
+      "unit_type": "Clinic",
+      "lower_limit": "6075000",
+      "Price_Per_Meter": "121500"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Giza",
+      "geol3": "Hadayek October",
+      "geol4": "Green City",
+      "unit_type": "Duplex",
+      "lower_limit": "5395200",
+      "Price_Per_Meter": "33720"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Giza",
+      "geol3": "Hadayek October",
+      "geol4": "Italian Neighborhood Road",
+      "unit_type": "Duplex",
+      "lower_limit": "3388160",
+      "Price_Per_Meter": "21176"
+    },
+    {
+      "cat": "Villas For Sale",
+      "geol2": "Giza",
+      "geol3": "Hadayek al-Ahram",
+      "geol4": "Gate 4 old - Horus",
+      "unit_type": "Stand Alone Villa",
+      "lower_limit": "6339000",
+      "Price_Per_Meter": "21130"
+    },
+    {
+      "cat": "Commercial for Sale",
+      "geol2": "Giza",
+      "geol3": "Sheikh Zayed",
+      "geol4": "The Forum Mall",
+      "unit_type": "Clinic",
+      "lower_limit": "4725000",
+      "Price_Per_Meter": "94500"
+    },
+    {
+      "cat": "Commercial for Sale",
+      "geol2": "Giza",
+      "geol3": "Sheikh Zayed",
+      "geol4": "The Forum Mall",
+      "unit_type": "Restaurant & Cafe",
+      "lower_limit": "49500000",
+      "Price_Per_Meter": "198000"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Giza",
+      "geol3": "Sheikh Zayed",
+      "geol4": "New Zayed",
+      "geol5": "La Castle 7",
+      "unit_type": "Apartment",
+      "lower_limit": "3500000",
+      "Price_Per_Meter": "35000"
+    },
+    {
+      "cat": "Villas For Sale",
+      "geol2": "Giza",
+      "geol3": "Sheikh Zayed",
+      "geol4": "Sodic Westown",
+      "geol5": "Westown Medical Center",
+      "unit_type": "Stand Alone Villa",
+      "lower_limit": "22500000",
+      "Price_Per_Meter": "75000"
+    },
+    {
+      "cat": "Commercial for Sale",
+      "geol2": "Giza",
+      "geol3": "Sheikh Zayed",
+      "geol4": "Royal City",
+      "unit_type": "Retail",
+      "lower_limit": "7750000",
+      "Price_Per_Meter": "155000"
+    },
+    {
+      "cat": "Villas For Sale",
+      "geol2": "Giza",
+      "geol3": "Sheikh Zayed",
+      "geol4": "Sodic Westown",
+      "geol5": "Westown Residences",
+      "unit_type": "Stand Alone Villa",
+      "lower_limit": "22950000",
+      "Price_Per_Meter": "76500"
+    },
+    {
+      "cat": "Vacation Homes for Sale",
+      "geol2": "Matruh",
+      "geol3": "North Coast",
+      "geol4": "Silver Sands",
+      "geol5": "The Cove",
+      "unit_type": "Chalet",
+      "lower_limit": "8050000",
+      "Price_Per_Meter": "115000"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Red Sea",
+      "geol3": "Gouna",
+      "geol4": "Mansions",
+      "unit_type": "Apartment",
+      "lower_limit": "10150000",
+      "Price_Per_Meter": "101500"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Red Sea",
+      "geol3": "Hurghada",
+      "geol4": "Aqua Fun Residence",
+      "unit_type": "Apartment",
+      "lower_limit": "9540000",
+      "Price_Per_Meter": "95400"
+    },
+    {
+      "cat": "Vacation Homes for Sale",
+      "geol2": "Suez",
+      "geol3": "Ain Sukhna",
+      "geol4": "Windora",
+      "unit_type": "Chalet",
+      "lower_limit": "3909500",
+      "Price_Per_Meter": "55850"
     }
   ]
 }
