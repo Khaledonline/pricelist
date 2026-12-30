@@ -109179,6 +109179,46 @@
       "avg_price": "485000",
       "upper_bound_ci_99": "485000",
       "lower_bound_ci_99": "485000"
+    },
+    {
+      "brand": "BMW",
+      "model": "520i",
+      "year": "1996",
+      "listings_count": "1",
+      "median_price": "350000",
+      "avg_price": "350000",
+      "upper_bound_ci_99": "350000",
+      "lower_bound_ci_99": "350000"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Tucson Hybrid",
+      "year": "2020",
+      "listings_count": "1",
+      "median_price": "1400000",
+      "avg_price": "1400000",
+      "upper_bound_ci_99": "1400000",
+      "lower_bound_ci_99": "1400000"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Range Rover",
+      "year": "2014",
+      "listings_count": "1",
+      "median_price": "950000",
+      "avg_price": "950000",
+      "upper_bound_ci_99": "950000",
+      "lower_bound_ci_99": "950000"
+    },
+    {
+      "brand": "MINI",
+      "model": "Cabrio",
+      "year": "2006",
+      "listings_count": "1",
+      "median_price": "550000",
+      "avg_price": "550000",
+      "upper_bound_ci_99": "550000",
+      "lower_bound_ci_99": "550000"
     }
   ]
 }
