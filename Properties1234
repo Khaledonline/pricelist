@@ -340,7 +340,7 @@
       "geol4": "1st District",
       "unit_type": "Retail",
       "lower_limit": "1500000",
-      "Price_Per_Meter": "139920"
+      "Price_Per_Meter": "75000"
     },
     {
       "cat": "Commercial for Sale",
@@ -757,16 +757,6 @@
       "unit_type": "Apartment",
       "lower_limit": "5500000",
       "Price_Per_Meter": "48400"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "1st Settlement",
-      "geol5": "Greya",
-      "unit_type": "Studio",
-      "lower_limit": "3500000",
-      "Price_Per_Meter": "102666"
     },
     {
       "cat": "Apartments for Sale",
@@ -5703,39 +5693,9 @@
       "geol3": "New Cairo",
       "geol4": "5th Settlement",
       "geol5": "AZAD",
-      "unit_type": "Apartment",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "70840"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "AZAD",
-      "unit_type": "Office",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "202400"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "AZAD",
       "unit_type": "Penthouse",
       "lower_limit": "10000000",
       "Price_Per_Meter": "65560"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "AZAD",
-      "unit_type": "Duplex",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "78320"
     },
     {
       "cat": "Commercial for Sale",
@@ -8716,16 +8676,6 @@
       "unit_type": "Twin House",
       "lower_limit": "15000000",
       "Price_Per_Meter": "75428"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Lake view Residence",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "36000000",
-      "Price_Per_Meter": "130240"
     },
     {
       "cat": "Apartments for Sale",
@@ -11861,16 +11811,6 @@
       "Price_Per_Meter": "58080"
     },
     {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Village Garden Katameya ( VGK )",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "84040"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Cairo",
       "geol3": "New Cairo",
@@ -11879,26 +11819,6 @@
       "unit_type": "Duplex",
       "lower_limit": "15000000",
       "Price_Per_Meter": "53240"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Village Garden Katameya ( VGK )",
-      "unit_type": "Retail",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "234080"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Village Garden Katameya ( VGK )",
-      "unit_type": "Full Commercial Building",
-      "lower_limit": "50000000",
-      "Price_Per_Meter": "880000"
     },
     {
       "cat": "Villas For Sale",
@@ -12571,16 +12491,6 @@
       "Price_Per_Meter": "88000"
     },
     {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Noi",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "99440"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Cairo",
       "geol3": "New Cairo",
@@ -12882,16 +12792,6 @@
       "unit_type": "Studio",
       "lower_limit": "2000000",
       "Price_Per_Meter": "58666"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "6th Settlement",
-      "geol5": "Alca",
-      "unit_type": "Apartment",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "35200"
     },
     {
       "cat": "Apartments for Sale",
@@ -15619,16 +15519,6 @@
       "Price_Per_Meter": "60720"
     },
     {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Amwaj",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "70000"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
@@ -15741,15 +15631,6 @@
       "unit_type": "Stand Alone Villa",
       "lower_limit": "7000000",
       "Price_Per_Meter": "20532"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Smoha",
-      "geol4": "Antoniadis City",
-      "unit_type": "Apartment",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "36080"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -16070,15 +15951,6 @@
       "unit_type": "Penthouse",
       "lower_limit": "6000000",
       "Price_Per_Meter": "48000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Aroma Residence",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "52000"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -16484,15 +16356,6 @@
       "unit_type": "Standalone Villa",
       "lower_limit": "15000000",
       "Price_Per_Meter": "95000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Azha",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "68000"
     },
     {
       "cat": "Villas For Sale",
@@ -17284,15 +17147,6 @@
       "unit_type": "Standalone Villa",
       "lower_limit": "5000000",
       "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Bella Romance",
-      "unit_type": "Twin House",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "35000"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -19120,16 +18974,6 @@
       "unit_type": "Apartment",
       "lower_limit": "6000000",
       "Price_Per_Meter": "95040"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Cali Coast",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "90342"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -22764,24 +22608,6 @@
       "unit_type": "Full Commercial Building",
       "lower_limit": "60000000",
       "Price_Per_Meter": "69520"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Unknown",
-      "unit_type": "Studio",
-      "lower_limit": "1500000",
-      "Price_Per_Meter": "89320"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Unknown",
-      "unit_type": "Apartment",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "42680"
     },
     {
       "cat": "Apartments for Sale",
@@ -28812,16 +28638,6 @@
       "geol3": "North Coast",
       "geol4": "Ras Al Hekma",
       "geol5": "Jefaira",
-      "unit_type": "Twin House",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "52800"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Jefaira",
       "unit_type": "Standalone Villa",
       "lower_limit": "13000000",
       "Price_Per_Meter": "38132"
@@ -30998,15 +30814,6 @@
       "cat": "Vacation Homes for Sale",
       "geol2": "Suez",
       "geol3": "Ain Sukhna",
-      "geol4": "La Vista 3",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "58520"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
       "geol4": "La Vista 4",
       "unit_type": "Chalet",
       "lower_limit": "6000000",
@@ -31495,16 +31302,6 @@
       "Price_Per_Meter": "117332"
     },
     {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "La Vista Ras El Hikma",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "119240"
-    },
-    {
       "cat": "Villas For Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
@@ -31642,15 +31439,6 @@
       "unit_type": "Penthouse",
       "lower_limit": "6000000",
       "Price_Per_Meter": "36080"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "La Vista Topaz of Ain Sokhna",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "80520"
     },
     {
       "cat": "Villas For Sale",
@@ -36944,16 +36732,6 @@
       "Price_Per_Meter": "65120"
     },
     {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Mountain View Ras Al Hekma",
-      "unit_type": "Twin House",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "76120"
-    },
-    {
       "cat": "Villas For Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
@@ -42221,15 +41999,6 @@
       "geol2": "Giza",
       "geol3": "6th of October",
       "geol4": "Rawda",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "95040"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Rawda",
       "unit_type": "Stand Alone Villa",
       "lower_limit": "18000000",
       "Price_Per_Meter": "42240"
@@ -44348,15 +44117,6 @@
       "unit_type": "Town House",
       "lower_limit": "9000000",
       "Price_Per_Meter": "71320"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "Mostakbal City",
-      "geol4": "Scenes",
-      "unit_type": "Twin House",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "77440"
     },
     {
       "cat": "Villas For Sale",
@@ -47395,16 +47155,6 @@
       "Price_Per_Meter": "8800"
     },
     {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Central Business District",
-      "geol5": "Taj Tower",
-      "unit_type": "Office",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "113520"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Cairo",
       "geol3": "New Capital City",
@@ -47655,16 +47405,6 @@
       "Price_Per_Meter": "44000"
     },
     {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Telal North Coast",
-      "unit_type": "Twin House",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "116160"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
@@ -47757,15 +47497,6 @@
       "unit_type": "Stand Alone Villa",
       "lower_limit": "12000000",
       "Price_Per_Meter": "73920"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Telal Sokhna",
-      "unit_type": "Twin House",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "67320"
     },
     {
       "cat": "Villas For Sale",
@@ -48328,16 +48059,6 @@
       "Price_Per_Meter": "88000"
     },
     {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "The Gate",
-      "unit_type": "Chalet",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "100760"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
@@ -48712,15 +48433,6 @@
       "geol2": "Alexandria",
       "geol3": "Smoha",
       "geol4": "The One",
-      "unit_type": "Apartment",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "49720"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Smoha",
-      "geol4": "The One",
       "unit_type": "Duplex",
       "lower_limit": "18000000",
       "Price_Per_Meter": "66000"
@@ -48859,15 +48571,6 @@
       "unit_type": "Town House",
       "lower_limit": "15000000",
       "Price_Per_Meter": "93720"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "Mostakbal City",
-      "geol4": "The Valleys",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "94600"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -64712,15 +64415,6 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Obour City",
-      "geol4": "Lake house",
-      "unit_type": "Apartment",
-      "lower_limit": "2000000",
-      "Price_Per_Meter": "20680"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Giza",
       "geol3": "Sheikh Zayed",
       "geol4": "New Park",
@@ -73153,15 +72847,6 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Smoha",
-      "geol4": "Festival City",
-      "unit_type": "Apartment",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "35200"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Cairo",
       "geol3": "Shorouk City",
       "geol4": "Family Housing",
@@ -73312,15 +72997,6 @@
       "unit_type": "Twin House",
       "lower_limit": "8000000",
       "Price_Per_Meter": "40228"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Smoha",
-      "geol4": "Alex start",
-      "unit_type": "Apartment",
-      "lower_limit": "4400000",
-      "Price_Per_Meter": "24640"
     },
     {
       "cat": "Apartments for Sale",
@@ -77617,15 +77293,6 @@
       "cat": "Vacation Homes for Sale",
       "geol2": "Red Sea",
       "geol3": "Hurghada",
-      "geol4": "El Hadaba District",
-      "unit_type": "Chalet",
-      "lower_limit": "2800000",
-      "Price_Per_Meter": "43560"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Hurghada",
       "geol4": "Mubarak Neighborhood",
       "unit_type": "Chalet",
       "lower_limit": "1900000",
@@ -77648,24 +77315,6 @@
       "unit_type": "Chalet",
       "lower_limit": "3800000",
       "Price_Per_Meter": "47770"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Hurghada",
-      "geol4": "Al Ahyaa District",
-      "unit_type": "Chalet",
-      "lower_limit": "2100000",
-      "Price_Per_Meter": "58520"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Hurghada",
-      "geol4": "Arabia Area",
-      "unit_type": "Chalet",
-      "lower_limit": "2900000",
-      "Price_Per_Meter": "47960"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -77801,15 +77450,6 @@
       "unit_type": "Chalet",
       "lower_limit": "3250000",
       "Price_Per_Meter": "40856"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Hurghada",
-      "geol4": "Mirage New Hawaii",
-      "unit_type": "Chalet",
-      "lower_limit": "2750000",
-      "Price_Per_Meter": "44000"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -78530,15 +78170,6 @@
       "unit_type": "Chalet",
       "lower_limit": "2650000",
       "Price_Per_Meter": "33314"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Hurghada",
-      "geol4": "Sheraton Rd",
-      "unit_type": "Apartment",
-      "lower_limit": "2280000",
-      "Price_Per_Meter": "50064"
     },
     {
       "cat": "Apartments for Sale",
@@ -89657,15 +89288,6 @@
       "Price_Per_Meter": "42680"
     },
     {
-      "cat": "Apartments for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Smoha",
-      "geol4": "Fayrouzit Smouha",
-      "unit_type": "Apartment",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "28160"
-    },
-    {
       "cat": "Vacation Homes for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
@@ -89765,15 +89387,6 @@
       "unit_type": "Stand Alone Villa",
       "lower_limit": "20000000",
       "Price_Per_Meter": "58666"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Smoha",
-      "geol4": "Grand View",
-      "unit_type": "Apartment",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "46200"
     },
     {
       "cat": "Apartments for Sale",
@@ -92107,16 +91720,6 @@
       "unit_type": "Apartment",
       "lower_limit": "3000000",
       "Price_Per_Meter": "23760"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Mist",
-      "unit_type": "Apartment",
-      "lower_limit": "3500000",
-      "Price_Per_Meter": "80960"
     },
     {
       "cat": "Apartments for Sale",
@@ -94584,16 +94187,6 @@
       "Price_Per_Meter": "20680"
     },
     {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "North house",
-      "unit_type": "Apartment",
-      "lower_limit": "3500000",
-      "Price_Per_Meter": "22440"
-    },
-    {
       "cat": "Villas For Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
@@ -95008,16 +94601,6 @@
       "unit_type": "Stand Alone Villa",
       "lower_limit": "7000000",
       "Price_Per_Meter": "37840"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "1st Settlement",
-      "geol5": "Greya",
-      "unit_type": "Apartment",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "55880"
     },
     {
       "cat": "Apartments for Sale",
@@ -98181,15 +97764,6 @@
       "Price_Per_Meter": "73332"
     },
     {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Gouna",
-      "geol4": "Mangroovy",
-      "unit_type": "Twin House",
-      "lower_limit": "15500000",
-      "Price_Per_Meter": "106040"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
@@ -100245,15 +99819,6 @@
       "unit_type": "Twin House",
       "lower_limit": "12000000",
       "Price_Per_Meter": "60342"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Smoha",
-      "geol4": "Grand Ville",
-      "unit_type": "Apartment",
-      "lower_limit": "4950000",
-      "Price_Per_Meter": "25080"
     },
     {
       "cat": "Apartments for Sale",
@@ -114722,16 +114287,6 @@
     {
       "cat": "Villas For Sale",
       "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "AZAD",
-      "unit_type": "iVilla",
-      "lower_limit": "27000000",
-      "Price_Per_Meter": "78760"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
       "geol3": "Shorouk City",
       "geol4": "5th District",
       "geol5": "Gawharat Al Shorouk",
@@ -115757,15 +115312,6 @@
       "unit_type": "Studio",
       "lower_limit": "2500000",
       "Price_Per_Meter": "45760"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Nasr City",
-      "geol4": "TRUE",
-      "unit_type": "Retail",
-      "lower_limit": "2000000",
-      "Price_Per_Meter": "66000"
     },
     {
       "cat": "Commercial for Sale",
@@ -117524,15 +117070,6 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Smoha",
-      "geol4": "The One",
-      "unit_type": "Duplex",
-      "lower_limit": "19000000",
-      "Price_Per_Meter": "66000"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Suez",
       "geol3": "Ain Sukhna",
       "geol4": "Bella Vento",
@@ -117804,15 +117341,6 @@
       "unit_type": "Stand Alone Villa",
       "lower_limit": "54000000",
       "Price_Per_Meter": "86240"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Ibni Baitak 5",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "18040"
     },
     {
       "cat": "Villas For Sale",
@@ -119936,15 +119464,6 @@
     {
       "cat": "Commercial for Sale",
       "geol2": "Cairo",
-      "geol3": "Nasr City",
-      "geol4": "TRUE",
-      "unit_type": "Full Commercial Building",
-      "lower_limit": "2410250",
-      "Price_Per_Meter": "68200"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
       "geol3": "Zahraa Al Maadi",
       "geol4": "Darna",
       "unit_type": "Office",
@@ -120991,16 +120510,6 @@
       "geol3": "New Cairo",
       "geol4": "1st Settlement",
       "geol5": "El Yasmeen 3",
-      "unit_type": "Office",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "97240"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "1st Settlement",
-      "geol5": "El Yasmeen 3",
       "unit_type": "Clinic",
       "lower_limit": "4000000",
       "Price_Per_Meter": "116600"
@@ -121559,16 +121068,6 @@
       "cat": "Commercial for Sale",
       "geol2": "Cairo",
       "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Intown",
-      "unit_type": "Office",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "78760"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
       "geol4": "1st Settlement",
       "geol5": "Taj City",
       "unit_type": "Full Commercial Building",
@@ -121641,15 +121140,6 @@
     },
     {
       "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "R8",
-      "unit_type": "Office",
-      "lower_limit": "4500000",
-      "Price_Per_Meter": "112640"
-    },
-    {
-      "cat": "Commercial for Sale",
       "geol2": "Alexandria",
       "geol3": "Sporting",
       "geol4": "Tiba St.",
@@ -121675,16 +121165,6 @@
       "unit_type": "Garage",
       "lower_limit": "5500000",
       "Price_Per_Meter": "29920"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El Herafeen",
-      "geol5": "Berket Al Nasr",
-      "unit_type": "Retail",
-      "lower_limit": "1000000",
-      "Price_Per_Meter": "31240"
     },
     {
       "cat": "Commercial for Sale",
@@ -123000,15 +122480,6 @@
     },
     {
       "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Ibni Baitak 5",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "18040"
-    },
-    {
-      "cat": "Villas For Sale",
       "geol2": "Cairo",
       "geol3": "New Capital City",
       "geol4": "R7",
@@ -123054,16 +122525,6 @@
       "unit_type": "Full Commercial Building",
       "lower_limit": "5000000",
       "Price_Per_Meter": "60280"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El Herafeen",
-      "geol5": "Berket Al Nasr",
-      "unit_type": "Retail",
-      "lower_limit": "1000000",
-      "Price_Per_Meter": "31240"
     },
     {
       "cat": "Apartments for Sale",
@@ -123246,15 +122707,6 @@
       "unit_type": "Cabin",
       "lower_limit": "9000000",
       "Price_Per_Meter": "191950"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "unit_type": "Twin House",
-      "lower_limit": "25000000",
-      "Price_Per_Meter": "205150"
     },
     {
       "cat": "Villas For Sale",
@@ -124423,16 +123875,6 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Uphill Residence",
-      "unit_type": "Apartment",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "53900"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Giza",
       "geol3": "6th of October",
       "geol4": "Tala",
@@ -125312,15 +124754,6 @@
       "Price_Per_Meter": "37400"
     },
     {
-      "cat": "Apartments for Sale",
-      "geol2": "Giza",
-      "geol3": "Sakiat Mekki",
-      "geol4": "Unknown",
-      "unit_type": "Duplex",
-      "lower_limit": "3500000",
-      "Price_Per_Meter": "27500"
-    },
-    {
       "cat": "Vacation Homes for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
@@ -125351,16 +124784,6 @@
       "Price_Per_Meter": "26400"
     },
     {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El Herafeen",
-      "geol5": "Berket Al Nasr",
-      "unit_type": "Apartment",
-      "lower_limit": "750000",
-      "Price_Per_Meter": "8250"
-    },
-    {
       "cat": "Villas For Sale",
       "geol2": "Giza",
       "geol3": "Hadayek October",
@@ -125372,41 +124795,12 @@
     {
       "cat": "Commercial for Sale",
       "geol2": "Cairo",
-      "geol3": "Mokattam",
-      "geol4": "9 Side",
-      "unit_type": "Office",
-      "lower_limit": "5800000",
-      "Price_Per_Meter": "127600"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "6th District",
-      "geol5": "Piazza 59 Mall",
-      "unit_type": "Office",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "440000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
       "geol3": "New Cairo",
       "geol4": "1st Settlement",
       "geol5": "El Yasmeen 3",
       "unit_type": "Office",
       "lower_limit": "3000000",
       "Price_Per_Meter": "66000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "3rd Settlement",
-      "geol5": "Saada",
-      "unit_type": "Office",
-      "lower_limit": "15500000",
-      "Price_Per_Meter": "341000"
     },
     {
       "cat": "Commercial for Sale",
@@ -125438,15 +124832,6 @@
     },
     {
       "cat": "Commercial for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Sporting",
-      "geol4": "Tiba St.",
-      "unit_type": "Office",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "154000"
-    },
-    {
-      "cat": "Commercial for Sale",
       "geol2": "Cairo",
       "geol3": "Salam City",
       "geol4": "El Herafeen",
@@ -125454,42 +124839,6 @@
       "unit_type": "Retail",
       "lower_limit": "1000000",
       "Price_Per_Meter": "22000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Nasr City",
-      "geol4": "9th Zone",
-      "unit_type": "Office",
-      "lower_limit": "4500000",
-      "Price_Per_Meter": "99000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Moharam Bik",
-      "geol4": "Moharam Bek St.",
-      "unit_type": "Office",
-      "lower_limit": "5500000",
-      "Price_Per_Meter": "121000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Al Hadrah",
-      "geol4": "Unknown",
-      "unit_type": "Office",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "88000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "7th District",
-      "unit_type": "Office",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "154000"
     },
     {
       "cat": "Apartments for Sale",
@@ -125596,15 +124945,6 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Sidi Beshr",
-      "geol4": "Mohamed Naguib St.",
-      "unit_type": "Apartment",
-      "lower_limit": "1000000",
-      "Price_Per_Meter": "18000"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
       "geol4": "Bella Vista",
@@ -125639,16 +124979,6 @@
       "unit_type": "Stand Alone Villa",
       "lower_limit": "8000000",
       "Price_Per_Meter": "29333"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Marseilia Beach 4",
-      "unit_type": "Town House",
-      "lower_limit": "8500000",
-      "Price_Per_Meter": "82333"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -128714,15 +128044,6 @@
       "Price_Per_Meter": "39600"
     },
     {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Sinai",
-      "geol3": "Ras Sedr",
-      "geol4": "Palm Beach",
-      "unit_type": "Twin House",
-      "lower_limit": "1500000",
-      "Price_Per_Meter": "9428"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Cairo",
       "geol3": "Shorouk City",
@@ -128790,16 +128111,6 @@
       "Price_Per_Meter": "5500"
     },
     {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Masaya",
-      "unit_type": "Twin House",
-      "lower_limit": "24000000",
-      "Price_Per_Meter": "150857"
-    },
-    {
       "cat": "Commercial for Sale",
       "geol2": "Cairo",
       "geol3": "New Cairo",
@@ -128849,157 +128160,6 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El Herafeen",
-      "geol5": "Berket  Al Nasr",
-      "unit_type": "Apartment",
-      "lower_limit": "750000",
-      "Price_Per_Meter": "8250"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Ibni Baitak  5",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "9166"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Mokattam",
-      "geol4": "9 Side",
-      "unit_type": "Office",
-      "lower_limit": "5800000",
-      "Price_Per_Meter": "127600"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "6th District",
-      "geol5": "Piazza 59 Mall",
-      "unit_type": "Office",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "440000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "1st Settlement",
-      "geol5": "El Yasmeen 3",
-      "unit_type": "Office",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "66000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "3rd Settlement",
-      "geol5": "Saada",
-      "unit_type": "Office",
-      "lower_limit": "15500000",
-      "Price_Per_Meter": "341000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Intown",
-      "unit_type": "Office",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "66000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "R8",
-      "unit_type": "Office",
-      "lower_limit": "4500000",
-      "Price_Per_Meter": "99000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Sporting",
-      "geol4": "Tiba St.",
-      "unit_type": "Office",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "154000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El Herafeen",
-      "geol5": "Berket  Al Nasr",
-      "unit_type": "Retail",
-      "lower_limit": "1000000",
-      "Price_Per_Meter": "22000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Nasr City",
-      "geol4": "9th Zone",
-      "unit_type": "Office",
-      "lower_limit": "4500000",
-      "Price_Per_Meter": "99000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Moharam Bik",
-      "geol4": "Moharam Bek St.",
-      "unit_type": "Office",
-      "lower_limit": "5500000",
-      "Price_Per_Meter": "121000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Al Hadrah",
-      "geol4": "Unknown",
-      "unit_type": "Office",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "88000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "7th District",
-      "unit_type": "Office",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "154000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "R8",
-      "geol5": "Ayyam",
-      "unit_type": "Apartment",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "44000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Zahraa Al Maadi",
-      "geol4": "Ashgar Darna",
-      "unit_type": "Penthouse",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "55000"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Alexandria",
       "geol3": "Sidi Beshr",
       "geol4": "Mohamed Naguib St.",
@@ -129027,16 +128187,6 @@
       "Price_Per_Meter": "62333"
     },
     {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "3rd Settlement",
-      "geol5": "Veloria",
-      "unit_type": "Apartment",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "55000"
-    },
-    {
       "cat": "Villas For Sale",
       "geol2": "Sinai",
       "geol3": "Sharm al-Sheikh",
@@ -129045,90 +128195,6 @@
       "unit_type": "Twin House",
       "lower_limit": "6500000",
       "Price_Per_Meter": "40857"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "1st Settlement",
-      "geol5": "Dyar Park",
-      "unit_type": "Twin House",
-      "lower_limit": "12500000",
-      "Price_Per_Meter": "785719"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Pearl Pyramids",
-      "unit_type": "Duplex",
-      "lower_limit": "13500000",
-      "Price_Per_Meter": "92812"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "Westrict",
-      "unit_type": "Hotel Apartment",
-      "lower_limit": "8500000",
-      "Price_Per_Meter": "187000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Regent's Square",
-      "unit_type": "Duplex",
-      "lower_limit": "13500000",
-      "Price_Per_Meter": "92812"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "One Piece",
-      "unit_type": "Apartment",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "77000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Roushdy",
-      "geol4": "Roushdy St.",
-      "unit_type": "Apartment",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "99000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Zahraa Al Maadi",
-      "geol4": "Ashgar Darna",
-      "unit_type": "Duplex",
-      "lower_limit": "6500000",
-      "Price_Per_Meter": "44687"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Sheraton",
-      "geol4": "Isola",
-      "unit_type": "Pharmacy",
-      "lower_limit": "31000000",
-      "Price_Per_Meter": "852500"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Mehwar Plaza Mall",
-      "unit_type": "Pharmacy",
-      "lower_limit": "38000000",
-      "Price_Per_Meter": "1045000"
     },
     {
       "cat": "Apartments for Sale",
@@ -129140,25 +128206,6 @@
       "Price_Per_Meter": "17187"
     },
     {
-      "cat": "Apartments for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Lasirena Mini Egypt",
-      "unit_type": "Studio",
-      "lower_limit": "1500000",
-      "Price_Per_Meter": "55000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El-Salam Sharkeya",
-      "geol5": "Gesr Al Suez St.",
-      "unit_type": "Apartment",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "27500"
-    },
-    {
       "cat": "Villas For Sale",
       "geol2": "Giza",
       "geol3": "Sheikh Zayed",
@@ -129167,81 +128214,6 @@
       "unit_type": "Town House",
       "lower_limit": "22500000",
       "Price_Per_Meter": "70000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Alexandria",
-      "geol3": "Roushdy",
-      "geol4": "Al Geish Road",
-      "unit_type": "Apartment",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "99000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "V Town",
-      "unit_type": "Town House",
-      "lower_limit": "10500000",
-      "Price_Per_Meter": "77000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Dose",
-      "unit_type": "Hotel Apartment",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "198000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Marakia Gardens",
-      "unit_type": "Chalet",
-      "lower_limit": "1500000",
-      "Price_Per_Meter": "235719"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Sinai",
-      "geol3": "Ras Sedr",
-      "geol4": "Palm Beach",
-      "unit_type": "Twin House",
-      "lower_limit": "1500000",
-      "Price_Per_Meter": "9428"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Shorouk City",
-      "geol4": "7th District",
-      "geol5": "1st Neighborhood",
-      "unit_type": "Apartment",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "55000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "1st Settlement",
-      "geol5": "Greya",
-      "unit_type": "Studio",
-      "lower_limit": "2000000",
-      "Price_Per_Meter": "73333"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Masaya",
-      "unit_type": "Twin House",
-      "lower_limit": "24000000",
-      "Price_Per_Meter": "150857"
     },
     {
       "cat": "Apartments for Sale",
@@ -130068,15 +129040,6 @@
       "Price_Per_Meter": "160333"
     },
     {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Ibni Baitak  4",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "4500000",
-      "Price_Per_Meter": "16500"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Alexandria",
       "geol3": "Agami",
@@ -130437,16 +129400,6 @@
       "unit_type": "Stand Alone Villa",
       "lower_limit": "14000000",
       "Price_Per_Meter": "51333"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Hacienda West",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "62857"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -131558,16 +130511,6 @@
     },
     {
       "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Orchidia",
-      "unit_type": "Twin House",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "31428"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
       "geol2": "Suez",
       "geol3": "Ain Sukhna",
       "geol4": "BOHO",
@@ -131592,15 +130535,6 @@
       "unit_type": "Duplex",
       "lower_limit": "1000000",
       "Price_Per_Meter": "6875"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Asyut",
-      "geol3": "Abu Teeg",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "2000000",
-      "Price_Per_Meter": "125719"
     },
     {
       "cat": "Villas For Sale",
@@ -132313,16 +131247,6 @@
       "unit_type": "Restaurant & Cafe",
       "lower_limit": "4500000",
       "Price_Per_Meter": "18000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El Herafeen",
-      "geol5": "Berket  Al Nasr",
-      "unit_type": "Apartment",
-      "lower_limit": "750000",
-      "Price_Per_Meter": "7500"
     },
     {
       "cat": "Apartments for Sale",
@@ -134314,34 +133238,6 @@
       "Price_Per_Meter": "7500"
     },
     {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Ibni Baitak  5",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "8333"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El Herafeen",
-      "geol5": "Berket  Al Nasr",
-      "unit_type": "Retail",
-      "lower_limit": "1000000",
-      "Price_Per_Meter": "20000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Ibni Baitak  4",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "4500000",
-      "Price_Per_Meter": "15000"
-    },
-    {
       "cat": "Commercial for Sale",
       "geol2": "Alexandria",
       "geol3": "Roushdy",
@@ -134578,15 +133474,6 @@
       "unit_type": "Retail",
       "lower_limit": "8000000",
       "Price_Per_Meter": "160000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Hyatt Centric Cairo West",
-      "unit_type": "Hotel Apartment",
-      "lower_limit": "8500000",
-      "Price_Per_Meter": "170000"
     },
     {
       "cat": "Apartments for Sale",
@@ -134832,16 +133719,6 @@
       "Price_Per_Meter": "120000"
     },
     {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "CreekView",
-      "unit_type": "Apartment",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "62000"
-    },
-    {
       "cat": "Commercial for Sale",
       "geol2": "Cairo",
       "geol3": "Sheraton",
@@ -134864,96 +133741,10 @@
       "geol2": "Cairo",
       "geol3": "New Cairo",
       "geol4": "5th Settlement",
-      "geol5": "CreekView",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "La Rosa",
-      "unit_type": "Twin House",
-      "lower_limit": "19000000",
-      "Price_Per_Meter": "108571"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "The Villa",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Solay",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
       "geol5": "Noi",
       "unit_type": "Twin House",
       "lower_limit": "15000000",
       "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Lake View Boutique",
-      "unit_type": "Twin House",
-      "lower_limit": "35000000",
-      "Price_Per_Meter": "200000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Al Safwa",
-      "unit_type": "Twin House",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Al Shorouk",
-      "unit_type": "Twin House",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "Al Solaimaneyah Gardens",
-      "unit_type": "Twin House",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Almaza Bay",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -134985,88 +133776,12 @@
     },
     {
       "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Azha",
-      "unit_type": "Twin House",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Azzar Islands",
-      "unit_type": "Twin House",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Heneish",
-      "geol5": "Beit Al Bahr",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
       "geol2": "Suez",
       "geol3": "Ain Sukhna",
       "geol4": "Bella Romance",
       "unit_type": "Twin House",
       "lower_limit": "5000000",
       "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Bo Island North Coast",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "BOHO",
-      "unit_type": "Twin House",
-      "lower_limit": "17000000",
-      "Price_Per_Meter": "97143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Hammam",
-      "geol5": "Bungalows",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "Marsa Matrouh",
-      "geol4": "Caesar Bay",
-      "unit_type": "Twin House",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Caesar Island",
-      "unit_type": "Twin House",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -135082,252 +133797,10 @@
       "cat": "Vacation Homes for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
-      "geol4": "Cecilia Lagoons",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Celebration West Beach",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "Mokattam",
-      "geol4": "Celesta Uptown",
-      "unit_type": "Twin House",
-      "lower_limit": "25000000",
-      "Price_Per_Meter": "142857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Coronado",
-      "unit_type": "Twin House",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "D Bay",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Dejoya 4",
-      "unit_type": "Town house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "66667"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Diplo Mountain View",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Direction White",
-      "unit_type": "Twin House",
-      "lower_limit": "11000000",
-      "Price_Per_Meter": "62857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
       "geol4": "Dose",
       "unit_type": "Twin House",
       "lower_limit": "20000000",
       "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Eastville",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Ein Bay",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Hammam",
-      "geol5": "EKO",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "El Marwa",
-      "unit_type": "Twin House",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "El Masyaf",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "Shorouk City",
-      "geol4": "El Shorouk Resort",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "First Heights",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Fouka Bay",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Gaia",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Gardenia Park 1",
-      "unit_type": "Twin House",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ghazala Bay",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Glee",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "Glen",
-      "unit_type": "Twin House",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Golf Porto Marina",
-      "unit_type": "Twin House",
-      "lower_limit": "3500000",
-      "Price_Per_Meter": "20000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Grand Valleys",
-      "unit_type": "Twin House",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Granville",
-      "unit_type": "Twin House",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Hacienda Bay",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Hacienda Heneish",
-      "unit_type": "Twin House",
-      "lower_limit": "16000000",
-      "Price_Per_Meter": "91429"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -135343,112 +133816,11 @@
       "cat": "Vacation Homes for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
-      "geol4": "Heliobeach",
-      "unit_type": "Twin House",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "17143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Sahl Hasheesh",
-      "geol4": "Il Bayou",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "IL Monte Galala",
-      "unit_type": "Twin House",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
       "geol4": "Ras Al Hekma",
       "geol5": "Jefaira",
       "unit_type": "Twin House",
       "lower_limit": "7000000",
       "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Jevera Bay",
-      "unit_type": "Twin House",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "June Sodic",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Katameya Coast",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Kingsway",
-      "unit_type": "Twin House",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Koun",
-      "unit_type": "Twin House",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "Mostakbal City",
-      "geol4": "Kukun",
-      "unit_type": "Twin House",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "La Luna Beach",
-      "unit_type": "Twin House",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "22857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "La Vista 2",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -135463,45 +133835,8 @@
       "cat": "Vacation Homes for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
-      "geol4": "La Vista Bay East",
-      "unit_type": "Twin House",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "La Vista Bay North Coast",
-      "unit_type": "Twin House",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "La Vista Cascada",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
       "geol4": "Ras Al Hekma",
       "geol5": "La Vista Ras El Hikma",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "La Vista Ray",
       "unit_type": "Twin House",
       "lower_limit": "10000000",
       "Price_Per_Meter": "57143"
@@ -135519,392 +133854,11 @@
       "cat": "Vacation Homes for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
-      "geol4": "Lasirena North Coast",
-      "geol5": "Lasirena North Coast",
-      "unit_type": "Twin House",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Lyv",
-      "unit_type": "Twin House",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Majada",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Hurghada",
-      "geol4": "Makadi Heights",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Makadi Bay",
-      "geol4": "Makadi Heights",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Mar Bay",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Marassi",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 1",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 2",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 4",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 5",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 6",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 7",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 8",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Marsa Baghush",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Hammam",
-      "geol5": "Marseilia Beach 2",
-      "unit_type": "Twin House",
-      "lower_limit": "1000000",
-      "Price_Per_Meter": "5714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Marseilia Beach 4",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Marseilia Beach 5",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Masaya",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Mazarine",
-      "unit_type": "Twin House",
-      "lower_limit": "16500000",
-      "Price_Per_Meter": "53000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Midtown Villa",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Mountain View",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Mountain View LVLS",
-      "unit_type": "Twin House",
-      "lower_limit": "11000000",
-      "Price_Per_Meter": "62857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Mountain View North Coast",
-      "unit_type": "Twin House",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
       "geol4": "Ras Al Hekma",
       "geol5": "Mountain View Ras Al Hekma",
       "unit_type": "Twin House",
       "lower_limit": "6000000",
       "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Mountain View Sokhna",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "6th Settlement",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Naia Bay",
-      "unit_type": "Twin House",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Ogami",
-      "unit_type": "Twin House",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Pali North Coast",
-      "unit_type": "Twin House",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Palm Hills",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Palm Villa",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Park West",
-      "unit_type": "Twin House",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Perla Marina",
-      "unit_type": "Twin House",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Piacera",
-      "unit_type": "Twin House",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Plage",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Playa",
-      "unit_type": "Twin House",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Porto Golf Marina",
-      "unit_type": "Twin House",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Porto Sokhna",
-      "unit_type": "Twin House",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "17143"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "Q Hills",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Q North",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
     },
     {
       "cat": "Villas For Sale",
@@ -135925,53 +133879,6 @@
       "Price_Per_Meter": "55857"
     },
     {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Sinai",
-      "geol3": "Ras Sedr",
-      "geol4": "Rivera Beach Ras Sedr",
-      "unit_type": "Twin House",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Roudy",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Royal Beach",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Safia",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Salt",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
       "cat": "Villas For Sale",
       "geol2": "Cairo",
       "geol3": "Mostakbal City",
@@ -135979,120 +133886,6 @@
       "unit_type": "Twin House",
       "lower_limit": "9000000",
       "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Sea View",
-      "unit_type": "Twin House",
-      "lower_limit": "3527142",
-      "Price_Per_Meter": "20155"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Seashell",
-      "unit_type": "Twin House",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Seazen",
-      "unit_type": "Twin House",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Shamasy",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Sia Lagoon",
-      "unit_type": "Twin House",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Silver Sands",
-      "unit_type": "Twin House",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "SOLARE",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "South Med",
-      "unit_type": "Twin House",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Stella Di Mare",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Stella Heights",
-      "unit_type": "Twin House",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Summer",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Swan Lake",
-      "unit_type": "Twin House",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -136114,192 +133907,10 @@
       "Price_Per_Meter": "51429"
     },
     {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "The Groove",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
       "cat": "Villas For Sale",
       "geol2": "Cairo",
       "geol3": "Mostakbal City",
       "geol4": "The Valleys",
-      "unit_type": "Twin House",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Tiba Rose",
-      "unit_type": "Twin House",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "2000000",
-      "Price_Per_Meter": "11429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Gouna",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Hurghada",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "22857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Makadi Bay",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Marsa Alam",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "Marsa Matrouh",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "1500000",
-      "Price_Per_Meter": "8571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Dakahlia",
-      "geol3": "New Mansoura",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "22857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Ras Gharib",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "17143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Sinai",
-      "geol3": "Ras Sedr",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "14286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Sahl Hasheesh",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "4500000",
-      "Price_Per_Meter": "25714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Soma Bay",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "V West",
-      "unit_type": "Twin House",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Village Sia",
-      "unit_type": "Twin House",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "17143"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "Waslet Dahshur",
-      "unit_type": "Twin House",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Dakahlia",
-      "geol3": "New Mansoura",
-      "geol4": "Zahya",
-      "unit_type": "Twin House",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "Zed Towers",
-      "unit_type": "Twin House",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Zoya Ghazala Bay",
       "unit_type": "Twin House",
       "lower_limit": "15000000",
       "Price_Per_Meter": "85714"
@@ -136312,53 +133923,6 @@
       "unit_type": "Apartment",
       "lower_limit": "2000000",
       "Price_Per_Meter": "20000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Lagoons",
-      "unit_type": "Twin House",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "R8",
-      "geol5": "Lagoons",
-      "unit_type": "Twin House",
-      "lower_limit": "13000000",
-      "Price_Per_Meter": "74286"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "97 Hills",
-      "unit_type": "Twin House",
-      "lower_limit": "25000000",
-      "Price_Per_Meter": "142857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "unit_type": "Twin House",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "17143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "unit_type": "Twin House",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
     },
     {
       "cat": "Villas For Sale",
@@ -136371,134 +133935,12 @@
     },
     {
       "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Coral Sea Beach",
-      "unit_type": "Twin House",
-      "lower_limit": "10800000",
-      "Price_Per_Meter": "61714"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "North house",
-      "unit_type": "Apartment",
-      "lower_limit": "3500000",
-      "Price_Per_Meter": "35000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
       "geol2": "Red Sea",
       "geol3": "Gouna",
       "geol4": "Mangroovy",
       "unit_type": "Twin House",
       "lower_limit": "15500000",
       "Price_Per_Meter": "88571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Zahra",
-      "unit_type": "Twin House",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Sinai",
-      "geol3": "Arish",
-      "geol4": "Unknown",
-      "unit_type": "Twin House",
-      "lower_limit": "13950000",
-      "Price_Per_Meter": "79714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Dolphin Beach",
-      "unit_type": "Twin House",
-      "lower_limit": "13500000",
-      "Price_Per_Meter": "77143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Krair Lagoon",
-      "unit_type": "Twin House",
-      "lower_limit": "3500000",
-      "Price_Per_Meter": "20000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Tulip Residence",
-      "unit_type": "Twin House",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El Herafeen",
-      "geol5": "Berket  Al Nasr",
-      "unit_type": "Apartment",
-      "lower_limit": "750000",
-      "Price_Per_Meter": "7500"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "La Vista Gardens",
-      "unit_type": "Twin House",
-      "lower_limit": "13500000",
-      "Price_Per_Meter": "77143"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Ibni Baitak  5",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "8333"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Obour City",
-      "geol4": "Lake house",
-      "unit_type": "Duplex",
-      "lower_limit": "6500000",
-      "Price_Per_Meter": "40625"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Al Reviera",
-      "unit_type": "Twin House",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El Herafeen",
-      "geol5": "Berket  Al Nasr",
-      "unit_type": "Retail",
-      "lower_limit": "1000000",
-      "Price_Per_Meter": "20000"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -136527,15 +133969,6 @@
       "unit_type": "Twin House",
       "lower_limit": "24000000",
       "Price_Per_Meter": "137143"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Ibni Baitak  4",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "4500000",
-      "Price_Per_Meter": "15000"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -138453,46 +135886,10 @@
       "cat": "Vacation Homes for Sale",
       "geol2": "Red Sea",
       "geol3": "hurghada",
-      "geol4": "Touristic Center",
-      "unit_type": "Chalet",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "35714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
       "geol4": "El Hadaba District",
       "unit_type": "Chalet",
       "lower_limit": "2800000",
       "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Mubarak Neighborhood",
-      "unit_type": "Chalet",
-      "lower_limit": "1900000",
-      "Price_Per_Meter": "27143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Lazuli",
-      "unit_type": "Chalet",
-      "lower_limit": "3200000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "La Quinta Heights",
-      "unit_type": "Chalet",
-      "lower_limit": "3800000",
-      "Price_Per_Meter": "54286"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -138516,865 +135913,10 @@
       "cat": "Vacation Homes for Sale",
       "geol2": "Red Sea",
       "geol3": "hurghada",
-      "geol4": "El Sakkala District",
-      "unit_type": "Chalet",
-      "lower_limit": "3500000",
-      "Price_Per_Meter": "50000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "La Mer Residence",
-      "unit_type": "Chalet",
-      "lower_limit": "3300000",
-      "Price_Per_Meter": "47143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Juliana Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3600000",
-      "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Al Dau Strand",
-      "unit_type": "Chalet",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "El Dahar District",
-      "unit_type": "Chalet",
-      "lower_limit": "2000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "El Horeya District",
-      "unit_type": "Chalet",
-      "lower_limit": "2300000",
-      "Price_Per_Meter": "32857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Intercontinental District",
-      "unit_type": "Chalet",
-      "lower_limit": "3400000",
-      "Price_Per_Meter": "48571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Jasmine Palace Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "4200000",
-      "Price_Per_Meter": "60000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Eagles Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3100000",
-      "Price_Per_Meter": "44286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sunrise Garden Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3850000",
-      "Price_Per_Meter": "55000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sunrise Mamlouk Palace",
-      "unit_type": "Chalet",
-      "lower_limit": "3700000",
-      "Price_Per_Meter": "52857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Oasis Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "42857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Club Golden 5",
-      "unit_type": "Chalet",
-      "lower_limit": "2700000",
-      "Price_Per_Meter": "38571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Westside Village",
-      "unit_type": "Chalet",
-      "lower_limit": "2400000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sunrise Holidays",
-      "unit_type": "Chalet",
-      "lower_limit": "3250000",
-      "Price_Per_Meter": "46429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
       "geol4": "Mirage New Hawaii",
       "unit_type": "Chalet",
       "lower_limit": "2750000",
       "Price_Per_Meter": "39286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Montillon Grand Horizon",
-      "unit_type": "Chalet",
-      "lower_limit": "2950000",
-      "Price_Per_Meter": "42143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Rabella Village",
-      "unit_type": "Chalet",
-      "lower_limit": "2650000",
-      "Price_Per_Meter": "37857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Abrim Residence",
-      "unit_type": "Chalet",
-      "lower_limit": "2200000",
-      "Price_Per_Meter": "31429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Turtles Beach",
-      "unit_type": "Chalet",
-      "lower_limit": "2450000",
-      "Price_Per_Meter": "35000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Grand Plaza",
-      "unit_type": "Chalet",
-      "lower_limit": "3450000",
-      "Price_Per_Meter": "49286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Malaki Club",
-      "unit_type": "Chalet",
-      "lower_limit": "3350000",
-      "Price_Per_Meter": "47857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "The Desert Rose",
-      "unit_type": "Chalet",
-      "lower_limit": "4050000",
-      "Price_Per_Meter": "57857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "One7 Residence",
-      "unit_type": "Chalet",
-      "lower_limit": "4150000",
-      "Price_Per_Meter": "59286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sea Light Hurghada",
-      "unit_type": "Chalet",
-      "lower_limit": "3550000",
-      "Price_Per_Meter": "50714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Zahabia Hotel & Beach",
-      "unit_type": "Chalet",
-      "lower_limit": "2880000",
-      "Price_Per_Meter": "41143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Ali Baba Palace",
-      "unit_type": "Chalet",
-      "lower_limit": "3650000",
-      "Price_Per_Meter": "52143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Jasmine Village",
-      "unit_type": "Chalet",
-      "lower_limit": "2750000",
-      "Price_Per_Meter": "39286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Pharaoh Club Saint Maria Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3050000",
-      "Price_Per_Meter": "43571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Festival Le Jardin Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3480000",
-      "Price_Per_Meter": "49714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Tiba Garden",
-      "unit_type": "Chalet",
-      "lower_limit": "2150000",
-      "Price_Per_Meter": "30714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Aqua Palms Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "2280000",
-      "Price_Per_Meter": "32571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Reemyvera Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3220000",
-      "Price_Per_Meter": "46000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sunny Days Al Palacio",
-      "unit_type": "Chalet",
-      "lower_limit": "2980000",
-      "Price_Per_Meter": "42571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Selena Bay Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3380000",
-      "Price_Per_Meter": "48286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sunny Days Palma De Mirette",
-      "unit_type": "Chalet",
-      "lower_limit": "3080000",
-      "Price_Per_Meter": "44000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Jewels Sahara Boutique Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3180000",
-      "Price_Per_Meter": "45429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Papas Beach Club",
-      "unit_type": "Chalet",
-      "lower_limit": "2600000",
-      "Price_Per_Meter": "37143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Arabia Azur Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3150000",
-      "Price_Per_Meter": "45000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Geisum Village",
-      "unit_type": "Chalet",
-      "lower_limit": "2480000",
-      "Price_Per_Meter": "35429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Mövenpick Resort Hurghada",
-      "unit_type": "Chalet",
-      "lower_limit": "3850000",
-      "Price_Per_Meter": "55000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Nubia Aqua Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "2580000",
-      "Price_Per_Meter": "36857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "White Beach Albatros",
-      "unit_type": "Chalet",
-      "lower_limit": "3950000",
-      "Price_Per_Meter": "56429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Nefert Bay Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3280000",
-      "Price_Per_Meter": "46857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Le Pacha Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3020000",
-      "Price_Per_Meter": "43143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Lavanda Beach",
-      "unit_type": "Chalet",
-      "lower_limit": "3420000",
-      "Price_Per_Meter": "48857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Florenza Khamsin Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "2620000",
-      "Price_Per_Meter": "37429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sindbad Club Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3680000",
-      "Price_Per_Meter": "52571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Comfort Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "2920000",
-      "Price_Per_Meter": "41714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Titanic Aqua Park Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3750000",
-      "Price_Per_Meter": "53571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Regina Royal Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "2720000",
-      "Price_Per_Meter": "38857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Toya Palace",
-      "unit_type": "Chalet",
-      "lower_limit": "2320000",
-      "Price_Per_Meter": "33143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Panorama Bungalows Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3120000",
-      "Price_Per_Meter": "44571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Royal Lagoons Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3520000",
-      "Price_Per_Meter": "50286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Diamond Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "2620000",
-      "Price_Per_Meter": "37429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "King Tut Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "2750000",
-      "Price_Per_Meter": "39286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Scandic Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3220000",
-      "Price_Per_Meter": "46000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Roma Beach Club",
-      "unit_type": "Chalet",
-      "lower_limit": "3050000",
-      "Price_Per_Meter": "43571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Triton Empire Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "2850000",
-      "Price_Per_Meter": "40714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Emerald Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3320000",
-      "Price_Per_Meter": "47429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sphinx Resort Hurghada",
-      "unit_type": "Chalet",
-      "lower_limit": "2220000",
-      "Price_Per_Meter": "31714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Festival Riviera Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3550000",
-      "Price_Per_Meter": "50714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Albatros Palace",
-      "unit_type": "Chalet",
-      "lower_limit": "4200000",
-      "Price_Per_Meter": "60000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Magawish Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3620000",
-      "Price_Per_Meter": "51714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Palma Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "2900000",
-      "Price_Per_Meter": "41429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sunny Home",
-      "unit_type": "Chalet",
-      "lower_limit": "2180000",
-      "Price_Per_Meter": "31143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Hilton Hurghada Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3780000",
-      "Price_Per_Meter": "54000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Bougainville Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3480000",
-      "Price_Per_Meter": "49714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Charm Life Paradise Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3180000",
-      "Price_Per_Meter": "45429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Samra Bay Marina",
-      "unit_type": "Chalet",
-      "lower_limit": "3900000",
-      "Price_Per_Meter": "55714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Baron Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "4150000",
-      "Price_Per_Meter": "59286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Festival Shedwan Golden Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3280000",
-      "Price_Per_Meter": "46857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Marina Residence",
-      "unit_type": "Chalet",
-      "lower_limit": "3880000",
-      "Price_Per_Meter": "55429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Marlin Inn Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "42857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "The Three Corners Royal Star Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3380000",
-      "Price_Per_Meter": "48286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Lobby Bar",
-      "unit_type": "Chalet",
-      "lower_limit": "2050000",
-      "Price_Per_Meter": "29286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Al Dorra Residence",
-      "unit_type": "Chalet",
-      "lower_limit": "2950000",
-      "Price_Per_Meter": "42143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Jaz Bluemarine Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "4050000",
-      "Price_Per_Meter": "57857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Minamark resort",
-      "unit_type": "Chalet",
-      "lower_limit": "2820000",
-      "Price_Per_Meter": "40286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Nagwa Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "2600000",
-      "Price_Per_Meter": "37143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sand Beach",
-      "unit_type": "Chalet",
-      "lower_limit": "2480000",
-      "Price_Per_Meter": "35429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Desert Pearl",
-      "unit_type": "Chalet",
-      "lower_limit": "2380000",
-      "Price_Per_Meter": "34000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Jaz Aquamarine",
-      "unit_type": "Chalet",
-      "lower_limit": "4100000",
-      "Price_Per_Meter": "58571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Dana Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3850000",
-      "Price_Per_Meter": "55000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Citadel Azur Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3750000",
-      "Price_Per_Meter": "53571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Lillyland Beach Club Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3680000",
-      "Price_Per_Meter": "52571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sindbad Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3320000",
-      "Price_Per_Meter": "47429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Grand Seas Resort Hostmark",
-      "unit_type": "Chalet",
-      "lower_limit": "3220000",
-      "Price_Per_Meter": "46000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Storia Del Mare",
-      "unit_type": "Chalet",
-      "lower_limit": "3120000",
-      "Price_Per_Meter": "44571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Harmony Lagoon Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3020000",
-      "Price_Per_Meter": "43143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Hurghada Marina",
-      "unit_type": "Chalet",
-      "lower_limit": "4200000",
-      "Price_Per_Meter": "60000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Bella Vista",
-      "unit_type": "Chalet",
-      "lower_limit": "2900000",
-      "Price_Per_Meter": "41429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Seagull Beach Resort Hurghada",
-      "unit_type": "Chalet",
-      "lower_limit": "3450000",
-      "Price_Per_Meter": "49286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Marriott Beach Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3550000",
-      "Price_Per_Meter": "50714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Sentido Mamlouk Palace Resort",
-      "unit_type": "Chalet",
-      "lower_limit": "3950000",
-      "Price_Per_Meter": "56429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "hurghada",
-      "geol4": "Marine Sports Club",
-      "unit_type": "Chalet",
-      "lower_limit": "2650000",
-      "Price_Per_Meter": "37857"
     },
     {
       "cat": "Apartments for Sale",
@@ -141388,16 +137930,6 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Village Garden Katameya ( VGK )",
-      "unit_type": "Apartment",
-      "lower_limit": "7200000",
-      "Price_Per_Meter": "62000"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Alexandria",
       "geol3": "Sidi Beshr",
       "geol4": "Gamal Abdel Nasser Road",
@@ -141454,32 +137986,12 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Village Garden Katameya ( VGK )",
-      "unit_type": "Penthouse",
-      "lower_limit": "17100000",
-      "Price_Per_Meter": "85500"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Red Sea",
       "geol3": "Hurghada",
       "geol4": "Jasmine Palace Resort",
       "unit_type": "Apartment",
       "lower_limit": "3450000",
       "Price_Per_Meter": "34500"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Village Garden Katameya ( VGK )",
-      "unit_type": "Duplex",
-      "lower_limit": "20700000",
-      "Price_Per_Meter": "129375"
     },
     {
       "cat": "Commercial for Sale",
@@ -142106,16 +138618,6 @@
       "unit_type": "Factory",
       "lower_limit": "1600000",
       "Price_Per_Meter": "1600"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "W55",
-      "unit_type": "Office",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "200000"
     },
     {
       "cat": "Residential Land",
@@ -143848,45 +140350,6 @@
       "Price_Per_Meter": "150000"
     },
     {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Hyde Park Business District",
-      "unit_type": "Office",
-      "lower_limit": "20700000",
-      "Price_Per_Meter": "414000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Park St. Edition",
-      "unit_type": "Office",
-      "lower_limit": "84300000",
-      "Price_Per_Meter": "1686000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Katameya",
-      "geol4": "Citystars Park Street",
-      "unit_type": "Office",
-      "lower_limit": "27100000",
-      "Price_Per_Meter": "542000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "1st Settlement",
-      "geol5": "Swan Lake Katameya",
-      "unit_type": "Office",
-      "lower_limit": "31350000",
-      "Price_Per_Meter": "627000"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Cairo",
       "geol3": "Zahraa Al Maadi",
@@ -144237,15 +140700,6 @@
       "unit_type": "Office",
       "lower_limit": "4000000",
       "Price_Per_Meter": "82857"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Nasr City",
-      "geol4": "TRUE",
-      "unit_type": "Apartment",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "25000"
     },
     {
       "cat": "Commercial for Sale",
@@ -144652,71 +141106,6 @@
       "unit_type": "Retail",
       "lower_limit": "15500000",
       "Price_Per_Meter": "210000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Nasr City",
-      "geol4": "TRUE",
-      "unit_type": "Apartment",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "25000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El Herafeen",
-      "geol5": "Berket  Al Nasr",
-      "unit_type": "Apartment",
-      "lower_limit": "750000",
-      "Price_Per_Meter": "7500"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Nasr City",
-      "geol4": "TRUE",
-      "unit_type": "Retail",
-      "lower_limit": "2000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Ibni Baitak  5",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "8333"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Nasr City",
-      "geol4": "TRUE",
-      "unit_type": "Full Commercial Building",
-      "lower_limit": "2410250",
-      "Price_Per_Meter": "1205"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "Salam City",
-      "geol4": "El Herafeen",
-      "geol5": "Berket  Al Nasr",
-      "unit_type": "Retail",
-      "lower_limit": "1000000",
-      "Price_Per_Meter": "20000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Hadayek October",
-      "geol4": "Ibni Baitak  4",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "4500000",
-      "Price_Per_Meter": "15000"
     },
     {
       "cat": "Apartments for Sale",
@@ -147688,16 +144077,6 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Tamr Henna",
-      "unit_type": "Apartment",
-      "lower_limit": "5100000",
-      "Price_Per_Meter": "34000"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
       "geol4": "Ras Al Hekma",
@@ -147705,16 +144084,6 @@
       "unit_type": "Apartment",
       "lower_limit": "6500000",
       "Price_Per_Meter": "54000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Tamr Henna",
-      "unit_type": "Duplex",
-      "lower_limit": "6300000",
-      "Price_Per_Meter": "25000"
     },
     {
       "cat": "Apartments for Sale",
@@ -147915,26 +144284,6 @@
       "unit_type": "Office",
       "lower_limit": "3300000",
       "Price_Per_Meter": "55000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Tamr Henna",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "52000000",
-      "Price_Per_Meter": "65000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Tamr Henna",
-      "unit_type": "Twin House",
-      "lower_limit": "13500000",
-      "Price_Per_Meter": "45000"
     },
     {
       "cat": "Villas For Sale",
@@ -149858,15 +146207,6 @@
       "Price_Per_Meter": "26000"
     },
     {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Riviera",
-      "unit_type": "Twin House",
-      "lower_limit": "4500000",
-      "Price_Per_Meter": "32000"
-    },
-    {
       "cat": "Villas For Sale",
       "geol2": "Giza",
       "geol3": "Haram",
@@ -149894,16 +146234,6 @@
       "unit_type": "iVilla",
       "lower_limit": "7200000",
       "Price_Per_Meter": "42500"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Azad",
-      "unit_type": "Penthouse",
-      "lower_limit": "16500000",
-      "Price_Per_Meter": "75000"
     },
     {
       "cat": "Apartments for Sale",
@@ -150528,16 +146858,6 @@
       "unit_type": "iVilla",
       "lower_limit": "14500000",
       "Price_Per_Meter": "48000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Azad",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "11550000",
-      "Price_Per_Meter": "46000"
     },
     {
       "cat": "Villas For Sale",
@@ -151776,16 +148096,6 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "The Gate",
-      "unit_type": "Apartment",
-      "lower_limit": "15500000",
-      "Price_Per_Meter": "115000"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Giza",
       "geol3": "Sheikh Zayed",
       "geol4": "Dahya",
@@ -151909,16 +148219,6 @@
       "unit_type": "Duplex",
       "lower_limit": "6200000",
       "Price_Per_Meter": "26000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "The Gate",
-      "unit_type": "Studio",
-      "lower_limit": "6450000",
-      "Price_Per_Meter": "130000"
     },
     {
       "cat": "Commercial for Sale",
@@ -152255,1553 +148555,6 @@
       "Price_Per_Meter": "29000"
     },
     {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "La Rosa",
-      "unit_type": "Twin house",
-      "lower_limit": "19000000",
-      "Price_Per_Meter": "108571"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "The Villa",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Solay",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Noi",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Lake View Boutique",
-      "unit_type": "Twin house",
-      "lower_limit": "35000000",
-      "Price_Per_Meter": "200000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Al Safwa",
-      "unit_type": "Twin house",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Al Shorouk",
-      "unit_type": "Twin house",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "Al Solaimaneyah Gardens",
-      "unit_type": "Twin house",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Almaza Bay",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Amwaj",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Aroma Residence",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Azha",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Azha",
-      "unit_type": "Twin house",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Azzar Islands",
-      "unit_type": "Twin house",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Heneish",
-      "geol5": "Beit Al Bahr",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Bella Romance",
-      "unit_type": "Twin house",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Bo Island North Coast",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "BOHO",
-      "unit_type": "Twin house",
-      "lower_limit": "17000000",
-      "Price_Per_Meter": "97143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Hammam",
-      "geol5": "Bungalows",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "Marsa Matrouh",
-      "geol4": "Caesar Bay",
-      "unit_type": "Twin house",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Caesar Island",
-      "unit_type": "Twin house",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Cali Coast",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Cecilia Lagoons",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Celebration West Beach",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "Mokattam",
-      "geol4": "Celesta Uptown",
-      "unit_type": "Twin house",
-      "lower_limit": "25000000",
-      "Price_Per_Meter": "142857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Coronado",
-      "unit_type": "Twin house",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "D Bay",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Diplo Mountain View",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Direction White",
-      "unit_type": "Twin house",
-      "lower_limit": "11000000",
-      "Price_Per_Meter": "62857"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Eastville",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Ein Bay",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Hammam",
-      "geol5": "EKO",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "El Marwa",
-      "unit_type": "Twin house",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "El Masyaf",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "Shorouk City",
-      "geol4": "El Shorouk Resort",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "First Heights",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Fouka Bay",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Gaia",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Gardenia Park 1",
-      "unit_type": "Twin house",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ghazala Bay",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Glee",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "Glen",
-      "unit_type": "Twin house",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Golf Porto Marina",
-      "unit_type": "Twin house",
-      "lower_limit": "3500000",
-      "Price_Per_Meter": "20000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Grand Valleys",
-      "unit_type": "Twin house",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Granville",
-      "unit_type": "Twin house",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Hacienda Bay",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Hacienda Heneish",
-      "unit_type": "Twin house",
-      "lower_limit": "16000000",
-      "Price_Per_Meter": "91429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Hacienda West",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Heliobeach",
-      "unit_type": "Twin house",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "17143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Sahl Hasheesh",
-      "geol4": "Il Bayou",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "IL Monte Galala",
-      "unit_type": "Twin house",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Jefaira",
-      "unit_type": "Twin house",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Jevera Bay",
-      "unit_type": "Twin house",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "June Sodic",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Katameya Coast",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Kingsway",
-      "unit_type": "Twin house",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Koun",
-      "unit_type": "Twin house",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "Mostakbal City",
-      "geol4": "Kukun",
-      "unit_type": "Twin house",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "La Luna Beach",
-      "unit_type": "Twin house",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "22857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "La Vista 2",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "La Vista 3",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "La Vista Bay East",
-      "unit_type": "Twin house",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "La Vista Bay North Coast",
-      "unit_type": "Twin house",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "La Vista Cascada",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "La Vista Ras El Hikma",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "La Vista Ray",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "La Vista Topaz of Ain Sokhna",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Lasirena North Coast",
-      "geol5": "Lasirena North Coast",
-      "unit_type": "Twin house",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Lyv",
-      "unit_type": "Twin house",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Majada",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Hurghada",
-      "geol4": "Makadi Heights",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Makadi Bay",
-      "geol4": "Makadi Heights",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Mar Bay",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Marassi",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 1",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 2",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 4",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 5",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 6",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 7",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Marina 8",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Marsa Baghush",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Hammam",
-      "geol5": "Marseilia Beach 2",
-      "unit_type": "Twin house",
-      "lower_limit": "1000000",
-      "Price_Per_Meter": "5714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Marseilia Beach 4",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Marseilia Beach 5",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Masaya",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Mazarine",
-      "unit_type": "Twin house",
-      "lower_limit": "19000000",
-      "Price_Per_Meter": "108571"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Midtown Villa",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Mountain View",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Mountain View LVLS",
-      "unit_type": "Twin house",
-      "lower_limit": "11000000",
-      "Price_Per_Meter": "62857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Mountain View North Coast",
-      "unit_type": "Twin house",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Mountain View Ras Al Hekma",
-      "unit_type": "Twin house",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Mountain View Sokhna",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "6th Settlement",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Naia Bay",
-      "unit_type": "Twin house",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Ogami",
-      "unit_type": "Twin house",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Pali North Coast",
-      "unit_type": "Twin house",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Palm Hills",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Palm Villa",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Park West",
-      "unit_type": "Twin house",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Perla Marina",
-      "unit_type": "Twin house",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Piacera",
-      "unit_type": "Twin house",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Plage",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Playa",
-      "unit_type": "Twin house",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Porto Golf Marina",
-      "unit_type": "Twin house",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Porto Sokhna",
-      "unit_type": "Twin house",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "17143"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "Q Hills",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Q North",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Rawda",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "Rewaya",
-      "unit_type": "Twin house",
-      "lower_limit": "11000000",
-      "Price_Per_Meter": "62857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Sinai",
-      "geol3": "Ras Sedr",
-      "geol4": "Rivera Beach Ras Sedr",
-      "unit_type": "Twin house",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Roudy",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Royal Beach",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Safia",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Salt",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "Mostakbal City",
-      "geol4": "Scenes",
-      "unit_type": "Twin house",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Sea View",
-      "unit_type": "Twin house",
-      "lower_limit": "3527142",
-      "Price_Per_Meter": "20155"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Seashell",
-      "unit_type": "Twin house",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Seazen",
-      "unit_type": "Twin house",
-      "lower_limit": "12000000",
-      "Price_Per_Meter": "68571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Shamasy",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Sia Lagoon",
-      "unit_type": "Twin house",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Silver Sands",
-      "unit_type": "Twin house",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "SOLARE",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "South Med",
-      "unit_type": "Twin house",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Stella Di Mare",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Stella Heights",
-      "unit_type": "Twin house",
-      "lower_limit": "7000000",
-      "Price_Per_Meter": "40000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "geol5": "Summer",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Swan Lake",
-      "unit_type": "Twin house",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Telal North Coast",
-      "unit_type": "Twin house",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Telal Sokhna",
-      "unit_type": "Twin house",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "The Groove",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "Mostakbal City",
-      "geol4": "The Valleys",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Tiba Rose",
-      "unit_type": "Twin house",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "102857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "2000000",
-      "Price_Per_Meter": "11429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Gouna",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Hurghada",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "22857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Makadi Bay",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Marsa Alam",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "Marsa Matrouh",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "1500000",
-      "Price_Per_Meter": "8571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Dakahlia",
-      "geol3": "New Mansoura",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "4000000",
-      "Price_Per_Meter": "22857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Ras Gharib",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "17143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Sinai",
-      "geol3": "Ras Sedr",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "2500000",
-      "Price_Per_Meter": "14286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Sahl Hasheesh",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "4500000",
-      "Price_Per_Meter": "25714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Soma Bay",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "8000000",
-      "Price_Per_Meter": "45714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "V West",
-      "unit_type": "Twin house",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "geol5": "Village Sia",
-      "unit_type": "Twin house",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "17143"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "Waslet Dahshur",
-      "unit_type": "Twin house",
-      "lower_limit": "9000000",
-      "Price_Per_Meter": "51429"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Dakahlia",
-      "geol3": "New Mansoura",
-      "geol4": "Zahya",
-      "unit_type": "Twin house",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "Zed Towers",
-      "unit_type": "Twin house",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Zoya Ghazala Bay",
-      "unit_type": "Twin house",
-      "lower_limit": "15000000",
-      "Price_Per_Meter": "85714"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "Lagoons",
-      "unit_type": "Twin house",
-      "lower_limit": "14000000",
-      "Price_Per_Meter": "80000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
-      "geol4": "R8",
-      "geol5": "Lagoons",
-      "unit_type": "Twin house",
-      "lower_limit": "13000000",
-      "Price_Per_Meter": "74286"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "97 Hills",
-      "unit_type": "Twin house",
-      "lower_limit": "25000000",
-      "Price_Per_Meter": "142857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Alamein",
-      "unit_type": "Twin house",
-      "lower_limit": "3000000",
-      "Price_Per_Meter": "17143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Ras Al Hekma",
-      "unit_type": "Twin house",
-      "lower_limit": "10000000",
-      "Price_Per_Meter": "57143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Coral Sea Beach",
-      "unit_type": "Twin house",
-      "lower_limit": "10800000",
-      "Price_Per_Meter": "61714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Red Sea",
-      "geol3": "Gouna",
-      "geol4": "Mangroovy",
-      "unit_type": "Twin house",
-      "lower_limit": "15500000",
-      "Price_Per_Meter": "88571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Zahra",
-      "unit_type": "Twin house",
-      "lower_limit": "20000000",
-      "Price_Per_Meter": "114286"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Sinai",
-      "geol3": "Arish",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "13950000",
-      "Price_Per_Meter": "79714"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Dolphin Beach",
-      "unit_type": "Twin house",
-      "lower_limit": "13500000",
-      "Price_Per_Meter": "77143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Krair Lagoon",
-      "unit_type": "Twin house",
-      "lower_limit": "3500000",
-      "Price_Per_Meter": "20000"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "Tulip Residence",
-      "unit_type": "Twin house",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Suez",
-      "geol3": "Ain Sukhna",
-      "geol4": "La Vista Gardens",
-      "unit_type": "Twin house",
-      "lower_limit": "13500000",
-      "Price_Per_Meter": "77143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Al Reviera",
-      "unit_type": "Twin house",
-      "lower_limit": "6000000",
-      "Price_Per_Meter": "34286"
-    },
-    {
       "cat": "Apartments for Sale",
       "geol2": "Matruh",
       "geol3": "North Coast",
@@ -153810,53 +148563,6 @@
       "unit_type": "Hotel Apartment",
       "lower_limit": "11757000",
       "Price_Per_Meter": "235140"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "unit_type": "Twin house",
-      "lower_limit": "25000000",
-      "Price_Per_Meter": "142857"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Sinai",
-      "geol3": "Ras Sedr",
-      "geol4": "Palm Beach",
-      "unit_type": "Twin house",
-      "lower_limit": "1500000",
-      "Price_Per_Meter": "8571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Masaya",
-      "unit_type": "Twin house",
-      "lower_limit": "24000000",
-      "Price_Per_Meter": "137143"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Orchidia",
-      "unit_type": "Twin house",
-      "lower_limit": "5000000",
-      "Price_Per_Meter": "28571"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Asyut",
-      "geol3": "Abu Teeg",
-      "geol4": "Unknown",
-      "unit_type": "Twin house",
-      "lower_limit": "2000000",
-      "Price_Per_Meter": "11429"
     },
     {
       "cat": "Vacation Homes for Sale",
@@ -156453,16 +151159,6 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Esse Residence",
-      "unit_type": "Apartment",
-      "lower_limit": "18000000",
-      "Price_Per_Meter": "75000"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Giza",
       "geol3": "Sheikh Zayed",
       "geol4": "Royal Gardens",
@@ -158414,16 +153110,6 @@
     },
     {
       "cat": "Commercial for Sale",
-      "geol2": "Giza",
-      "geol3": "Sheikh Zayed",
-      "geol4": "Waslet Dahshur",
-      "geol5": "City Walk Mall",
-      "unit_type": "Pharmacy",
-      "lower_limit": "24500000",
-      "Price_Per_Meter": "350000"
-    },
-    {
-      "cat": "Commercial for Sale",
       "geol2": "Alexandria",
       "geol3": "Asafra",
       "geol4": "Al Qadsin St.",
@@ -158538,16 +153224,6 @@
       "unit_type": "Retail",
       "lower_limit": "3800000",
       "Price_Per_Meter": "76000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "El Khalifa",
-      "geol4": "El Qalaa",
-      "geol5": "Al Sayeda Nafisa St.",
-      "unit_type": "Pharmacy",
-      "lower_limit": "5200000",
-      "Price_Per_Meter": "130000"
     },
     {
       "cat": "Commercial for Sale",
@@ -158697,15 +153373,6 @@
       "unit_type": "Town House",
       "lower_limit": "6800000",
       "Price_Per_Meter": "34000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Giza",
-      "geol3": "Hadayek al-Ahram",
-      "geol4": "Gate 3 old - Khafre",
-      "unit_type": "iVilla",
-      "lower_limit": "5850000",
-      "Price_Per_Meter": "16500"
     },
     {
       "cat": "Apartments for Sale",
@@ -159160,16 +153827,6 @@
     },
     {
       "cat": "Apartments for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Sidi Abdel Rahman",
-      "geol5": "Masaya",
-      "unit_type": "Roof",
-      "lower_limit": "17100000",
-      "Price_Per_Meter": "68500"
-    },
-    {
-      "cat": "Apartments for Sale",
       "geol2": "Cairo",
       "geol3": "New Cairo",
       "geol4": "5th Settlement",
@@ -159367,16 +154024,6 @@
       "unit_type": "Stand Alone Villa",
       "lower_limit": "12150000",
       "Price_Per_Meter": "34000"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Hyde Park Business District",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "13450000",
-      "Price_Per_Meter": "103000"
     },
     {
       "cat": "Apartments for Sale",
@@ -161740,16 +156387,6 @@
       "cat": "Apartments for Sale",
       "geol2": "Cairo",
       "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Azad",
-      "unit_type": "Hotel Apartment",
-      "lower_limit": "4080000",
-      "Price_Per_Meter": "81600"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
       "geol4": "6th Settlement",
       "geol5": "Central Residence - Hyde Park Central",
       "unit_type": "Duplex",
@@ -163635,16 +158272,6 @@
       "unit_type": "Office",
       "lower_limit": "3960000",
       "Price_Per_Meter": "66000"
-    },
-    {
-      "cat": "Commercial for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Azad",
-      "unit_type": "Clinic",
-      "lower_limit": "13850000",
-      "Price_Per_Meter": "173125"
     },
     {
       "cat": "Commercial for Sale",
@@ -165537,16 +160164,6 @@
       "cat": "Apartments for Sale",
       "geol2": "Cairo",
       "geol3": "New Capital City",
-      "geol4": "R8",
-      "geol5": "De Joya 1",
-      "unit_type": "Apartment",
-      "lower_limit": "4450000",
-      "Price_Per_Meter": "34230"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Capital City",
       "geol4": "R7",
       "geol5": "Green Avenue",
       "unit_type": "Duplex",
@@ -167393,15 +162010,6 @@
       "unit_type": "Chalet",
       "lower_limit": "4050000",
       "Price_Per_Meter": "33750"
-    },
-    {
-      "cat": "Vacation Homes for Sale",
-      "geol2": "Matruh",
-      "geol3": "North Coast",
-      "geol4": "Vero",
-      "unit_type": "Chalet",
-      "lower_limit": "2050000",
-      "Price_Per_Meter": "27330"
     },
     {
       "cat": "Villas For Sale",
@@ -172690,16 +167298,6 @@
       "cat": "Villas For Sale",
       "geol2": "Cairo",
       "geol3": "Shorouk City",
-      "geol4": "4th District",
-      "geol5": "4th Neighborhood",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "24300000",
-      "Price_Per_Meter": "69430"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "Shorouk City",
       "geol4": "El Nady District",
       "unit_type": "Twin House",
       "lower_limit": "16200000",
@@ -173162,15 +167760,6 @@
       "unit_type": "Apartment",
       "lower_limit": "2700000",
       "Price_Per_Meter": "22500"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "Heliopolis",
-      "geol4": "Triumph Square",
-      "unit_type": "Apartment",
-      "lower_limit": "7650000",
-      "Price_Per_Meter": "47810"
     },
     {
       "cat": "Apartments for Sale",
@@ -183045,15 +177634,6 @@
       "unit_type": "Apartment",
       "lower_limit": "4150000",
       "Price_Per_Meter": "23060"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Investors",
-      "unit_type": "Apartment",
-      "lower_limit": "1300000",
-      "Price_Per_Meter": "11820"
     },
     {
       "cat": "Apartments for Sale",
@@ -194203,26 +188783,6 @@
       "cat": "Villas For Sale",
       "geol2": "Cairo",
       "geol3": "New Cairo",
-      "geol4": "3rd Settlement",
-      "geol5": "Saada",
-      "unit_type": "Town House",
-      "lower_limit": "27291000",
-      "Price_Per_Meter": "181940"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "3rd Settlement",
-      "geol5": "Saada",
-      "unit_type": "Stand Alone Villa",
-      "lower_limit": "30422400",
-      "Price_Per_Meter": "101408"
-    },
-    {
-      "cat": "Villas For Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
       "geol4": "5th Settlement",
       "geol5": "Moon Residences",
       "unit_type": "Town House",
@@ -194513,15 +189073,6 @@
       "unit_type": "Duplex",
       "lower_limit": "11200000",
       "Price_Per_Meter": "70000"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Investors",
-      "unit_type": "Apartment",
-      "lower_limit": "1622800",
-      "Price_Per_Meter": "16228"
     },
     {
       "cat": "Commercial for Sale",
@@ -195076,26 +189627,6 @@
       "unit_type": "Stand Alone Villa",
       "lower_limit": "385000000",
       "Price_Per_Meter": "299145"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "The Ark",
-      "unit_type": "Apartment",
-      "lower_limit": "24977000",
-      "Price_Per_Meter": "174407"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Cairo",
-      "geol3": "New Cairo",
-      "geol4": "5th Settlement",
-      "geol5": "Mivida",
-      "unit_type": "Apartment",
-      "lower_limit": "26048934",
-      "Price_Per_Meter": "176006"
     },
     {
       "cat": "Apartments for Sale",
@@ -196896,15 +191427,6 @@
       "unit_type": "Apartment",
       "lower_limit": "2307600",
       "Price_Per_Meter": "23076"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Investors",
-      "unit_type": "Apartment",
-      "lower_limit": "1622800",
-      "Price_Per_Meter": "16228"
     },
     {
       "cat": "Commercial for Sale",
@@ -199443,20 +193965,21 @@
     {
       "cat": "Apartments for Sale",
       "geol2": "Giza",
-      "geol3": "6th of October",
-      "geol4": "Investors",
-      "unit_type": "Apartment",
-      "lower_limit": "1714200",
-      "Price_Per_Meter": "17142"
-    },
-    {
-      "cat": "Apartments for Sale",
-      "geol2": "Giza",
       "geol3": "Faisal",
       "geol4": "Hassan Mohamed",
       "unit_type": "Penthouse",
       "lower_limit": "1890400",
       "Price_Per_Meter": "9452"
+    },
+    {
+      "cat": "Apartments for Sale",
+      "geol2": "Cairo",
+      "geol3": "New Cairo",
+      "geol4": "5th Settlement",
+      "geol5": "The Icon Residence",
+      "unit_type": "Apartment",
+      "lower_limit": "4500000",
+      "Price_Per_Meter": "50000"
     }
   ]
 }
