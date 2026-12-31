@@ -109219,6 +109219,116 @@
       "avg_price": "550000",
       "upper_bound_ci_99": "550000",
       "lower_bound_ci_99": "550000"
+    },
+    {
+      "brand": "Chery",
+      "model": "Tiggo 3",
+      "year": "2012",
+      "listings_count": "1",
+      "median_price": "290000",
+      "avg_price": "290000",
+      "upper_bound_ci_99": "290000",
+      "lower_bound_ci_99": "290000"
+    },
+    {
+      "brand": "Forthing",
+      "model": "S7",
+      "year": "2024",
+      "listings_count": "1",
+      "median_price": "1250000",
+      "avg_price": "1250000",
+      "upper_bound_ci_99": "1250000",
+      "lower_bound_ci_99": "1250000"
+    },
+    {
+      "brand": "Genesis",
+      "model": "GV70",
+      "year": "2026",
+      "listings_count": "1",
+      "median_price": "3050000",
+      "avg_price": "3050000",
+      "upper_bound_ci_99": "3050000",
+      "lower_bound_ci_99": "3050000"
+    },
+    {
+      "brand": "Hongqi",
+      "model": "Ousado",
+      "year": "2026",
+      "listings_count": "1",
+      "median_price": "1240000",
+      "avg_price": "1240000",
+      "upper_bound_ci_99": "1240000",
+      "lower_bound_ci_99": "1240000"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "EON",
+      "year": "2021",
+      "listings_count": "1",
+      "median_price": "1200000",
+      "avg_price": "1200000",
+      "upper_bound_ci_99": "1200000",
+      "lower_bound_ci_99": "1200000"
+    },
+    {
+      "brand": "Isuzu",
+      "model": "Trooper",
+      "year": "2019",
+      "listings_count": "1",
+      "median_price": "1350000",
+      "avg_price": "1350000",
+      "upper_bound_ci_99": "1350000",
+      "lower_bound_ci_99": "1350000"
+    },
+    {
+      "brand": "Kia",
+      "model": "Carnival MPV",
+      "year": "2024",
+      "listings_count": "1",
+      "median_price": "3050000",
+      "avg_price": "3050000",
+      "upper_bound_ci_99": "3050000",
+      "lower_bound_ci_99": "3050000"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "207",
+      "year": "2006",
+      "listings_count": "1",
+      "median_price": "400000",
+      "avg_price": "400000",
+      "upper_bound_ci_99": "400000",
+      "lower_bound_ci_99": "400000"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "504",
+      "year": "1985",
+      "listings_count": "1",
+      "median_price": "100000",
+      "avg_price": "100000",
+      "upper_bound_ci_99": "100000",
+      "lower_bound_ci_99": "100000"
+    },
+    {
+      "brand": "Porsche",
+      "model": "911 GT3",
+      "year": "2026",
+      "listings_count": "1",
+      "median_price": "17850000",
+      "avg_price": "17850000",
+      "upper_bound_ci_99": "17850000",
+      "lower_bound_ci_99": "17850000"
+    },
+    {
+      "brand": "XPeng",
+      "model": "GX",
+      "year": "2026",
+      "listings_count": "1",
+      "median_price": "3300000",
+      "avg_price": "3300000",
+      "upper_bound_ci_99": "3300000",
+      "lower_bound_ci_99": "3300000"
     }
   ]
 }
