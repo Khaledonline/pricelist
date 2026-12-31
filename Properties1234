@@ -3715,7 +3715,7 @@
       "geol4": "1st Settlement",
       "unit_type": "Apartment",
       "lower_limit": "2000000",
-      "Price_Per_Meter": "33000"
+      "Price_Per_Meter": "25000"
     },
     {
       "cat": "Commercial for Sale",
@@ -13720,7 +13720,7 @@
       "geol4": "Al Bitash",
       "unit_type": "Apartment",
       "lower_limit": "300000",
-      "Price_Per_Meter": "10000"
+      "Price_Per_Meter": "7000"
     },
     {
       "cat": "Apartments for Sale",
@@ -15779,7 +15779,7 @@
       "geol4": "Arkan Palm 205",
       "unit_type": "Clinic",
       "lower_limit": "3000000",
-      "Price_Per_Meter": "40080"
+      "Price_Per_Meter": "200080"
     },
     {
       "cat": "Apartments for Sale",
@@ -21922,7 +21922,7 @@
       "geol4": "Dreamland",
       "unit_type": "Apartment",
       "lower_limit": "2000000",
-      "Price_Per_Meter": "30360"
+      "Price_Per_Meter": "100360"
     },
     {
       "cat": "Apartments for Sale",
@@ -38122,7 +38122,7 @@
       "geol4": "Northern Expansions",
       "unit_type": "Apartment",
       "lower_limit": "2000000",
-      "Price_Per_Meter": "14280"
+      "Price_Per_Meter": "55280"
     },
     {
       "cat": "Apartments for Sale",
@@ -61488,7 +61488,7 @@
       "geol4": "Unknown",
       "unit_type": "Duplex",
       "lower_limit": "2000000",
-      "Price_Per_Meter": "13640"
+      "Price_Per_Meter": "80000"
     },
     {
       "cat": "Apartments for Sale",
@@ -79464,7 +79464,7 @@
       "geol5": "Hilltop Golf Villas",
       "unit_type": "Apartment",
       "lower_limit": "4500000",
-      "Price_Per_Meter": "45600"
+      "Price_Per_Meter": "100600"
     },
     {
       "cat": "Apartments for Sale",
@@ -149485,7 +149485,7 @@
       "geol5": "Zizinia",
       "unit_type": "Apartment",
       "lower_limit": "4800000",
-      "Price_Per_Meter": "48000"
+      "Price_Per_Meter": "35000"
     },
     {
       "cat": "Apartments for Sale",
@@ -169722,7 +169722,7 @@
       "geol4": "B6",
       "unit_type": "Apartment",
       "lower_limit": "4850000",
-      "Price_Per_Meter": "75000"
+      "Price_Per_Meter": "55000"
     },
     {
       "cat": "Apartments for Sale",
@@ -169786,7 +169786,7 @@
       "geol4": "B11",
       "unit_type": "Apartment",
       "lower_limit": "3750000",
-      "Price_Per_Meter": "75000"
+      "Price_Per_Meter": "60000"
     },
     {
       "cat": "Apartments for Sale",
@@ -184017,7 +184017,7 @@
       "geol4": "Unknown",
       "unit_type": "Apartment",
       "lower_limit": "6470500",
-      "Price_Per_Meter": "64705"
+      "Price_Per_Meter": "23705"
     },
     {
       "cat": "Commercial for Sale",
@@ -194448,6 +194448,15 @@
       "unit_type": "Studio",
       "lower_limit": "1392840",
       "Price_Per_Meter": "46428"
+    },
+    {
+      "cat": "Villas For Sale",
+      "geol2": "Cairo",
+      "geol3": "Madinaty",
+      "geol4": "B10",
+      "unit_type": "Stand Alone Villa",
+      "lower_limit": "8500000",
+      "Price_Per_Meter": "55400"
     }
   ]
 }
